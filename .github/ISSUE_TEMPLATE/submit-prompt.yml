@@ -1,0 +1,37 @@
+name: Submit a prompt
+description: Share a great result and the prompt behind it
+title: "[Prompt] "
+labels: ["prompt-submission"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Title
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: media
+    attributes:
+      label: Result link (video, demo or post)
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Original author (X handle or name)
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Rights
+      options:
+        - label: I am the author or the author allows sharing this prompt and result.
+          required: true

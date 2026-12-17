@@ -1,0 +1,33 @@
+{
+ "org": "genspark-ai",
+ "repo": "awesome-happywan-prompts",
+ "model": "HappyWan",
+ "hero": "assets/hero.png",
+ "link_base": "https://www.genspark.ai/tools/happywan-prompts",
+ "about": {
+  "en": [
+   "Alibaba's newest Wan video model, released December 2026.",
+   "Up to 45 seconds in one generation, with native synchronized audio, at up to 1080p.",
+   "Takes up to 50 reference images plus reference videos and audio, and can edit or extend an existing clip.",
+   "Available in Genspark Media Studio, no setup needed."
+  ],
+  "zh": [
+   "阿里最新的 Wan 视频模型，2026 年 12 月发布。",
+   "一次最长生成 45 秒，自带同步音频，最高 1080p。",
+   "最多支持 50 张参考图，外加参考视频和音频，还能编辑或续写已有视频。",
+   "在 Genspark Media Studio 里直接可用，不用配置。"
+  ],
+  "ja": [
+   "Alibaba の最新動画モデル Wan。2026 年 12 月リリース。",
+   "1 回の生成で最大 45 秒、音声つき、最大 1080p。",
+   "参考画像を最大 50 枚、さらに参考動画・音声も使え、既存の動画の編集や延長もできます。",
+   "Genspark Media Studio ですぐに使えます。"
+  ],
+  "ko": [
+   "알리바바의 최신 Wan 영상 모델, 2026년 12월 출시.",
+   "한 번에 최대 45초, 음성 포함, 최대 1080p.",
+   "참조 이미지 최대 50장과 참조 영상·오디오를 지원하고, 기존 영상을 편집하거나 이어서 만들 수 있습니다.",
+   "Genspark Media Studio에서 바로 쓸 수 있습니다."
+  ]
+ }
+}
