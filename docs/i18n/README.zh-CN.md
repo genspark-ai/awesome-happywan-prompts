@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-43-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-50-orange" alt="Prompts">
   <img src="https://img.shields.io/badge/made%20on%20Genspark-6-black" alt="Made on Genspark">
   <a href="https://github.com/genspark-ai/awesome-happywan-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-happywan-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
@@ -33,7 +33,7 @@
 | 浏览 | 线性列表 | 可筛选的图库 |
 | 运行提示词 | 手动复制粘贴 | 一键打开，提示词已填好 |
 | 修改 / 二创 | - | 改一句话重新生成 |
-| 全部提示词 | 精选 120 条 | 全部 43+ 条 |
+| 全部提示词 | 精选 120 条 | 全部 50+ 条 |
 
 ## HappyWan 是什么？
 
@@ -46,9 +46,9 @@
 
 | | |
 |---|---|
-| 本仓库提示词数 | **43** |
+| 本仓库提示词数 | **50** |
 | Genspark 实测 | **6** |
-| 最近更新 | 2026-12-18 00:14 UTC |
+| 最近更新 | 2026-12-18 04:00 UTC |
 
 ## 精选
 
@@ -2600,6 +2600,312 @@ A disaster-movie-style comedy where a polite hundred-metre monster in a tiny nec
 **作者:** [@ailker](https://x.com/ailker) | **原帖:** [原帖](https://x.com/ailker/status/2129247319342166516)
 
 **[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/happywan-prompts?id=hw-017&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-017)**
+
+---
+
+### No. 44: Armor slams onto the hero in one 45-second take
+
+![ref-to-video](https://img.shields.io/badge/-ref--to--video-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-043.mp4"><img src="../../assets/posters/hw-043.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-043.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/happywan-prompts?id=hw-043&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-043)
+
+#### 提示词
+<details><summary>Use @[character ref] as the exact and only reference for the character's identity and final appearance. Preserve the face, hairstyle, body proportions, costume, armor, accessories, materials, colors and overall visual style exactly.
+
+Create an explosive cinematic character assemb ...</summary>
+
+```text
+Use @[character ref] as the exact and only reference for the character's identity and final appearance. Preserve the face, hairstyle, body proportions, costume, armor, accessories, materials, colors and overall visual style exactly.
+
+Create an explosive cinematic character assembly sequence in a seamless, minimal three-dimensional space.
+
+The character begins wearing only a simple, fitted, opaque base garment. All outer clothing, armor, footwear and accessories are initially absent.
+
+Costume and armor components enter from outside the frame at tremendous velocity, violently colliding with their corresponding body regions and instantly locking into their exact final positions. Every attachment must feel like a powerful physical collision, never a gentle placement or floating magical transformation.
+
+Make IMPACT the central principle of the entire sequence.
+
+Every collision transfers visible kinetic energy into the character's body. A chest component slams into place and drives the torso backward. A shoulder plate strikes and violently rotates the upper body. A forearm component impacts and redirects the entire arm. Leg armor hits with enough force to disrupt the character's stance, forcing an immediate corrective step. Heavy components produce stronger full-body recoil.
+
+The character actively absorbs, redirects and exploits these forces. Each impact becomes the beginning of the next physical movement. Sudden recoils transform into aggressive body turns, explosive steps, sharp gestures, powerful stomps and dramatic changes in posture. The character appears exceptionally powerful, maintaining control despite the tremendous incoming momentum.
+
+Use sharp acceleration, abrupt physical stops, forceful directional changes, exaggerated follow-through and explosive recovery movements. Avoid soft, graceful or overly smooth choreography. Every movement must have weight, intention and aggression.
+
+The camera behaves as if physically affected by the same kinetic forces. Race alongside incoming armor components at extreme speed. Follow their trajectories directly into the collision. At the exact moment of contact, execute a violent impact jolt, abrupt camera roll, instantaneous perspective shift or explosive recoil.
+
+Immediately recover from each impact through aggressive reframing, high-speed counter-orbits, worm's-eye rises, overhead dives, crash zooms, rapid pullbacks and tight corkscrew trajectories. Camera impacts must be brief, directional and precisely synchronized with physical collisions, never continuous random shaking.
+
+Use extreme close-ups of components approaching the body at tremendous speed, followed by violent attachment and immediate full-body reveals that communicate the resulting force. Skim across armor surfaces, whip around rotating limbs and aggressively change elevation as the character absorbs incoming impacts.
+
+Every collision produces a distinct audiovisual impact signature: single-frame impact accents, directional shockwaves, compressed air bursts, material-appropriate sparks, sharp motion smears, secondary vibration, metallic resonance and deep percussive sound effects.
+
+Hard armor components slam together with thunderous mechanical impacts. Flexible costume sections strike, violently unfurl, wrap around the body and snap tight. Straps whip into position. Buckles close with explosive precision. Fabric and hair react to every sudden acceleration and collision.
+
+Progressively escalate from individual heavy impacts to rapid combinations of simultaneous attachments. Components arrive from opposing directions, striking different body regions in rapid succession. The character is driven through a continuous chain of forceful rotations, recoils, recoveries and powerful poses.
+
+Never allow the character to stand passively while components attach. The entire assembly must feel like a physical struggle against tremendous kinetic forces that the character gradually transforms into absolute control.
+
+Every attached component remains securely integrated into the final costume. Preserve exact design, placement, proportions and materials. Impacts never injure the character or damage the costume.
+
+Build toward a relentless final barrage. The remaining components converge at extreme velocity from multiple directions, producing a rapid chain of increasingly powerful collisions. The character absorbs the accumulated momentum through an explosive full-body rotation.
+
+The final major armor component strikes with the strongest impact of the entire sequence. The character forcefully plants their feet, releasing a massive directional shockwave as the camera violently recoils, dives toward ground level and accelerates into a dramatic low-angle counter-orbit.
+
+If the reference includes a weapon, it arrives at extreme velocity. The character catches it with a powerful physical recoil that transitions directly into the final pose.
+
+Finish with an overwhelming power pose. Strong grounded stance, commanding silhouette, intense expression and direct eye contact. The camera slams into its final hero composition with a sharp, decisive stop. Residual vibration, drifting particles and settling fabric communicate the tremendous energy of the completed transformation.
+
+One continuous, uninterrupted 45-second shot. Explosive physical choreography, aggressive impact-driven camera movement, extreme kinetic energy, heavy collision dynamics, precise audiovisual synchronization and relentless escalation.
+
+No cuts, no slow motion, no gentle attachments, no floating assembly, no passive mannequin behavior, no magical materialization, no teleportation, no continuous random camera shake, no costume damage, no injuries, no duplicated components, no broken anatomy, no redesign, no text, no logos and no background music.
+```
+
+</details>
+
+**好在哪:** A reusable character-reference prompt where each armor piece hits with real impact and the camera reacts, one continuous shot, complete prompt in the post.
+
+**作者:** [@aimikoda](https://x.com/aimikoda) | **原帖:** [原帖](https://x.com/aimikoda/status/2131835172991443284)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/happywan-prompts?id=hw-043&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-043)**
+
+---
+
+### No. 45: A character painted into existence from the feet up
+
+![ref-to-video](https://img.shields.io/badge/-ref--to--video-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-044.mp4"><img src="../../assets/posters/hw-044.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-044.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/happywan-prompts?id=hw-044&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-044)
+
+#### 提示词
+<details><summary>Use @[ref image] as the exact and only appearance reference for the character. Preserve the face, hairstyle, body proportions, outfit, accessories, materials, colors and overall visual style exactly.
+
+Create a fast, mesmerizing cinematic sequence in empty three-dimensional space  ...</summary>
+
+```text
+Use @[ref image] as the exact and only appearance reference for the character. Preserve the face, hairstyle, body proportions, outfit, accessories, materials, colors and overall visual style exactly.
+
+Create a fast, mesmerizing cinematic sequence in empty three-dimensional space where the character is built into existence through layered paint construction. No canvas, no floor, no studio, no environment and no pre-existing silhouette.
+
+The construction begins at the feet and progresses upward in one continuous connected flow. Nothing appears all at once and no isolated body part may form independently in empty space. Every newly formed section must grow directly from the section below it, so the character feels physically constructed from the feet upward.
+
+Paint is the construction material itself, not a decorative effect placed on top of the finished character. Fresh paint surges, wraps and deposits itself in successive layers. A first pass creates rough volume. Additional passes refine anatomy, clothing mass and silhouette. Further passes resolve folds, seams, facial structure, hair and surface detail. Once an area is completed, the paint effect disappears there and only the final character material remains. Visible paint exists only at the active construction edge where the next section is still forming.
+
+The character must not remain static during construction. As each new body region forms, it should already begin moving naturally. The feet plant and adjust, the legs shift weight, the hips rotate, the torso twists, the shoulders open, the arms flow, the hands articulate, the neck turns and the head rises into motion as it forms. The growing body should feel alive before completion, as if motion is being born together with the form itself. Hair and clothing should react dynamically to this movement and to the momentum of the paint flow.
+
+Start at the feet with dense paint accumulation forming the shoes and soles, then build upward through the ankles and lower legs. The lower legs extend into the knees and thighs, the thighs into the hips and torso, the torso into the shoulders and arms, the arms into the hands and fingers, then upward through the neck, head, face and hair. Clothing and accessories must emerge from their correct connected locations as part of the same upward progression.
+
+Use different paint behavior for different materials. Thick impasto strokes build major clothing masses and silhouette shapes. Broad painterly passes define anatomy and volume. Narrower brush trails carve seams, folds and accessory contours. Softer blended pigment resolves skin and organic surfaces. Dense glossy paint compresses into metallic or hard costume elements. Hair grows from the completed scalp through elongated flowing strokes that refine into the exact hairstyle from Image 1. All paint colors must come directly from the palette of reference image.
+
+Keep the camera extremely dynamic and cinematic while still following the upward build. Stay close to the active construction front and travel upward with it. Use aggressive vertical rises, fast push-ins, sweeping arcs, tight spirals, whip-like direction changes and macro fly-bys. Skim past wet paint as it becomes solid surface, orbit partially formed anatomy, then continue rising as the next connected section forms above. Frequently shift scale, from extreme close-ups of brush texture becoming fabric weave, skin detail or accessory edges to wider reveals of the partially completed body moving in space.
+
+The motion should build in intensity together with the construction. Early movement can be subtle and structural, then become increasingly expressive as more of the body is completed. By the time the torso and arms are formed, the character should already be performing a fluid, dynamic, visually striking motion rather than waiting in a neutral pose. The final fully formed character should land in a powerful moving reveal, not a static mannequin-like stance.
+
+The face is the final major completion event. The neck and head structure form first, then successive paint layers resolve the facial volume, eyes, nose, lips, skin detail and exact identity from reference image. Hair follows last, growing upward and outward from the completed scalp through flowing paint strokes that settle into the finished hairstyle while still responding to the character’s movement.
+
+Keep the entire sequence extremely fast, vertical, detailed and hypnotic. No slow motion, no disconnected floating parts, no teleporting anatomy, no duplicated limbs, no broken anatomy, no redesign, no extra props and no paint effect lingering on already finished surfaces.
+
+Finish at peak momentum as the final facial details, hair strands and costume micro-details lock into place. The last active paint strokes race upward across the remaining unfinished areas, resolve them into their final material state and vanish, leaving only the fully completed character from reference image. in a dynamic final motion beat as the camera performs a final energetic reveal.
+```
+
+</details>
+
+**好在哪:** A detailed reference-image prompt that builds the character from paint layers while it already moves, with full camera and material directions in the post.
+
+**作者:** [@aimikoda](https://x.com/aimikoda) | **原帖:** [原帖](https://x.com/aimikoda/status/2130954403641197003)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/happywan-prompts?id=hw-044&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-044)**
+
+---
+
+### No. 46: MORNING MILE coffee ad: dawn run to first sip
+
+![product ad](https://img.shields.io/badge/-product%20ad-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-045.mp4"><img src="../../assets/posters/hw-045.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-045.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/happywan-prompts?id=hw-045&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-045)
+
+#### 提示词
+```text
+A 40-second cinematic commercial for a fictional coffee brand called "MORNING MILE". The same young woman appears in every shot: short black hair, red windbreaker, white running shoes. Shot 1: aerial drone shot of a foggy coastal city at dawn, slow push-in. Shot 2: close-up of a bedside alarm clock reading 5:30, her hand slaps it off. Shot 3: side tracking shot as she runs along an empty seaside road in soft golden light. Shot 4: low-angle slow motion of her shoes splashing through a puddle. Shot 5: she stops at a small wooden coffee cart, the barista hands her a paper cup printed with "MORNING MILE", steam rising, shallow depth of field. Shot 6: medium close-up, she takes the first sip, closes her eyes and smiles as the sun breaks through the fog. Shot 7: the cup on the cart counter with the ocean behind it, clean bold white text appears on screen: "MORNING MILE - first sip, first light". Warm acoustic music, natural ambient sound of waves and footsteps, 35mm film look, subtle grain.
+```
+
+**好在哪:** Seven-shot 40-second ad for a fictional brand from one prompt, with the full shot list in the author's thread.
+
+**作者:** [@garlotic](https://x.com/garlotic) | **原帖:** [原帖](https://x.com/garlotic/status/2130926771285750233)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/happywan-prompts?id=hw-045&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-045)**
+
+---
+
+### No. 47: Christmas ad for a small family bakery
+
+![product ad](https://img.shields.io/badge/-product%20ad-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-046.mp4"><img src="../../assets/posters/hw-046.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-046.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/happywan-prompts?id=hw-046&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-046)
+
+#### 提示词
+```text
+A 45-second Christmas commercial for a small family bakery called "Holly & Hearth Bakery". Warm, cinematic. One continuous story in 5 shots:
+
+1. Early morning, snow outside. Slow dolly-in through the bakery window; the baker dusts flour on a wooden counter.
+2. Close-up of hands decorating a white frosted cake with red berries and a sprig of rosemary.
+3. A young family walks in from the snow as the bell above the door rings.
+4. The baker hands over a cake box tied with burgundy ribbon. The child's face lights up.
+5. The glowing shopfront at dusk with the text "Holly & Hearth Bakery" and "Christmas preorders open · Order by Dec 20".
+```
+
+**好在哪:** A 45-second, five-shot local-shop Christmas spot with on-screen text, made from a short prompt the author posted in the thread.
+
+**作者:** [@iam_chonchol](https://x.com/iam_chonchol) | **原帖:** [原帖](https://x.com/iam_chonchol/status/2131272316810359092)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/happywan-prompts?id=hw-046&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-046)**
+
+---
+
+### No. 48: NORTHLINE cold brew for the night-shift nurse
+
+![product ad](https://img.shields.io/badge/-product%20ad-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-047.mp4"><img src="../../assets/posters/hw-047.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-047.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/happywan-prompts?id=hw-047&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-047)
+
+#### 提示词
+<details><summary>A 40-second cinematic TV commercial for a fictional cold brew coffee brand called "NORTHLINE". Story: a tired night-shift nurse finishes her shift at dawn. Shot 1: wide establishing shot of a city hospital at blue hour, rain-soaked street, neon reflections. Shot 2: medium shot, s ...</summary>
+
+```text
+A 40-second cinematic TV commercial for a fictional cold brew coffee brand called "NORTHLINE". Story: a tired night-shift nurse finishes her shift at dawn. Shot 1: wide establishing shot of a city hospital at blue hour, rain-soaked street, neon reflections. Shot 2: medium shot, she walks out of the sliding doors, exhausted, rubbing her eyes, her ID badge stays clipped to her scrubs the whole time. Shot 3: close-up of her hand taking a matte black can with bold white text "NORTHLINE" out of the fridge of a small corner shop. Shot 4: one continuous close-up with no cut: she pulls the tab, the can opening clicks open facing her, and she brings that same opening straight to her lips and takes the first sip; the opening she drinks from is exactly where the tab was pulled; the first sunrise light hits her eyes. Shot 5: smooth tracking shot as she walks home along the river holding the open can, the city waking up, she smiles. Shot 6: product hero shot of the can on a wet stone ledge with the skyline behind, clean on-screen text "NORTHLINE. Made for the after-shift." Physically realistic hand and object interactions, consistent props between shots, warm cinematic color grade, 35mm film texture, shallow depth of field, ambient city sounds, soft piano score that builds to the final shot.
+```
+
+</details>
+
+**好在哪:** Six-shot 40-second ad for a fictional brand, with careful hand-and-can staging and a complete prompt plus setup in the thread.
+
+**作者:** [@marcusyul](https://x.com/marcusyul) | **原帖:** [原帖](https://x.com/marcusyul/status/2130029669437333727)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/happywan-prompts?id=hw-047&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-047)**
+
+---
+
+### No. 49: A watchmaker wakes a brass bird
+
+![cinematic short](https://img.shields.io/badge/-cinematic%20short-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-048.mp4"><img src="../../assets/posters/hw-048.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-048.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/happywan-prompts?id=hw-048&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-048)
+
+#### 提示词
+<details><summary>Create a 15-second cinematic short: in a quiet watchmaker’s workshop, a woman brings a tiny mechanical bird to life for the first time. The mood moves from concentrated uncertainty to restrained wonder.
+
+GLOBAL SETTINGS
+Realistic live-action photography, 16:9 composition. A small ...</summary>
+
+```text
+Create a 15-second cinematic short: in a quiet watchmaker’s workshop, a woman brings a tiny mechanical bird to life for the first time. The mood moves from concentrated uncertainty to restrained wonder.
+
+GLOBAL SETTINGS
+Realistic live-action photography, 16:9 composition. A small workshop at dusk. Warm light from a shaded desk lamp falls across a scratched walnut workbench; cool window light outlines the woman’s hair and shoulders. Brass surfaces show subtle tarnish, fingerprints, and fine machining marks. Natural skin texture, gentle highlight roll-off, subtle film grain.
+
+The watchmaker is a woman in her early forties with short dark hair, wearing a charcoal shirt with rolled sleeves. A single palm-sized brass bird stands at the center of the workbench. Its wings consist of overlapping metal feathers; its feet remain planted until takeoff. Maintain the same woman, clothing, bird design, and workshop layout throughout.
+
+SHOT 1 — 00:00–00:04
+Extreme close-up at workbench height, shallow depth of field. The brass bird faces screen right. The woman’s left fingertips gently steady its base while her right thumb and forefinger rotate a small winding key on its back through one deliberate turn.
+
+Slowly push the camera toward the key. Show slight resistance in her fingers as the spring tightens. She releases the key and withdraws both hands, leaving the bird unobstructed.
+
+Sound: crisp ratchet clicks synchronized to the turn, soft sleeve movement, faint rain against the window. No dialogue.
+
+SHOT 2 — 00:04–00:08
+Cut to an eye-level close-up of the woman, with the bird softly blurred in the lower foreground. She watches it, holding her breath; her lips press together slightly.
+
+At 00:05, the bird lets out a single metallic chirp. Her gaze immediately settles on it. Her brow relaxes; she exhales, and one corner of her mouth rises into a small, involuntary smile.
+
+From 00:06 to 00:08, smoothly rack focus from her eyes to the bird as it turns its head toward her. The bird’s head movement ends with a tiny mechanical settling motion.
+
+Sound: one delicate chirp, a quiet mechanism ticking, her gentle exhale, continuing rain.
+
+SHOT 3 — 00:08–00:12
+Cut to a medium three-quarter view showing the woman and the workbench. Preserve the bird’s position and orientation from the preceding shot.
+
+The bird lowers its body, opens both articulated wings, then beats them downward. Its feet release the wood only as it lifts. A loose paper scrap beneath it flutters from the displaced air.
+
+The bird rises to the woman’s eye level, about thirty centimeters in front of her, and hovers with rapid, consistent wingbeats. Track upward with the ascent while making a gentle twenty-degree arc around the workbench. Keep both the bird and her reaction visible.
+
+Sound: synchronized fine metallic wing flutter and a brief paper rustle. The woman remains silent.
+
+SHOT 4 — 00:12–00:15
+Cut to a close-up of the woman with the hovering bird visible beside her face. Warm reflections from its moving wings flicker subtly across her cheek.
+
+Her eyes follow the bird. After a short pause, she says softly, with quiet amazement: “There you are.”
+
+Allow the line to finish naturally. Hold on her small smile and the hovering bird through the final moment.
+
+Sound: clear, intimate dialogue with natural lip synchronization; gentle wing flutter and faint rain underneath.
+
+GLOBAL CONTROLS
+Keep the performance understated and physically natural. Maintain consistent lighting, screen direction, object scale, and mechanical construction across cuts. All movement plays at normal speed.
+
+No subtitles, on-screen text, logos, narration, or background music. Preserve dialogue, rain, breathing, and synchronized mechanical sounds. No additional people or birds.
+```
+
+</details>
+
+**好在哪:** A precisely timed four-shot 15-second short with per-shot sound and a single line of dialogue, full prompt in the thread.
+
+**作者:** [@svpino](https://x.com/svpino) | **原帖:** [原帖](https://x.com/svpino/status/2130699023904559448)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/happywan-prompts?id=hw-048&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-048)**
+
+---
+
+### No. 50: A French cliff-path conversation in Brittany
+
+![dialogue / multilingual test](https://img.shields.io/badge/-dialogue%20/%20multilingual%20test-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-049.mp4"><img src="../../assets/posters/hw-049.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-049.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/happywan-prompts?id=hw-049&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-049)
+
+#### 提示词
+<details><summary>Sunny late summer afternoon on a narrow coastal footpath in Brittany, France, winding along the top of a cliff through bright yellow blooming gorse and heather. Deep blue sky with a few white clouds, sparkling turquoise sea below, pink granite rocks, warm golden natural light, ge ...</summary>
+
+```text
+Sunny late summer afternoon on a narrow coastal footpath in Brittany, France, winding along the top of a cliff through bright yellow blooming gorse and heather. Deep blue sky with a few white clouds, sparkling turquoise sea below, pink granite rocks, warm golden natural light, gentle sea breeze moving the gorse. Shot on 16mm film with natural grain, warm natural colors, 1990s French auteur cinema style, no music. 
+Camera: handheld throughout, operated by a single camera operator walking with the actors, slight natural sway and small breathing movements, loose documentary framing, never stabilized. Multiple cuts between angles: walking shots from the front and from behind on the path, two-shots, over-the-shoulder shots, and closer shots on their faces, edited with the rhythm of the conversation.
+All dialogue is spoken in French, with natural native French pronunciation, a relaxed conversational rhythm and clear diction.Characters: MARGOT, a 25-year-old French woman with shoulder-length chestnut hair blowing in the wind, wearing a navy and white striped sailor sweater and light beige trousers, canvas espadrilles. LÉO, a 23-year-old French man with short dark tousled hair, wearing a loose white linen shirt with rolled sleeves and grey trousers, hands in his pockets, canvas espadrilles.Margot and Léo walk one behind the other along the narrow path between the gorse bushes, then side by side when the path widens.
+MARGOT (curious, teasing, in French): "Alors, Solène ? Tu l'as rappelée ?"
+LÉO (evasive, in French): "Non. Elle voulait aller à Bréhat samedi. Mais samedi, Claire arrive par le train de quatorze heures."
+MARGOT (amused, precise, in French): "Donc tu vas chercher Claire à la gare, et tu penses à Solène tout l'après-midi."
+LÉO (defensive, in French): "Je n'ai pas dit ça."
+MARGOT (casually, without looking at him, in French): "Et si Claire ne venait pas ?"Léo stops walking on the path.
+LÉO (in French): "Pourquoi tu dis ça ?"
+MARGOT (turning back to him, calm, in French): "Elle m'a appelée hier soir."Silence. 
+Léo stands still among the yellow gorse, stunned, the wind in his hair. Margot gives him a small enigmatic smile, turns and keeps walking ahead along the cliff path. Léo watches her go, then slowly follows. The final image lingers on the two figures on the winding path above the sea.
+Natural acting, realistic gestures and subtle facial expressions, spontaneous and talkative mood. Live direct sound: sea breeze in the microphone, distant waves crashing below, seagulls, insects buzzing in the gorse, footsteps on the dry path.
+```
+
+</details>
+
+**好在哪:** A full French-dialogue scene in 1990s auteur style on 16mm, with characters, lines and sound design all in the post.
+
+**作者:** [@EricKerArt](https://x.com/EricKerArt) | **原帖:** [原帖](https://x.com/EricKerArt/status/2129996935050539457)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/happywan-prompts?id=hw-049&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-049)**
 
 ---
 
