@@ -9,7 +9,6 @@
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
   <img src="https://img.shields.io/badge/prompts-50-orange" alt="Prompts">
-  <img src="https://img.shields.io/badge/made%20on%20Genspark-6-black" alt="Made on Genspark">
   <a href="https://github.com/genspark-ai/awesome-happywan-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-happywan-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -22,7 +21,7 @@
   <a href="https://www.genspark.ai/tools/happywan-prompts?utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=gallery">ギャラリー</a> · <a href="#注目">注目</a> · <a href="#すべてのプロンプト">すべてのプロンプト</a> · <a href="https://github.com/genspark-ai/awesome-happywan-prompts/issues/new?template=submit-prompt.yml">プロンプトを投稿</a> · <a href="../../CONTRIBUTING.md">コントリビュート</a>
 </p>
 
-> すべてのプロンプトに原作者と元投稿のリンクを記載しています。**Genspark で生成** と表示された動画は、同じプロンプトで私たちが生成したものです。削除をご希望の権利者の方は [issue を作成](https://github.com/genspark-ai/awesome-happywan-prompts/issues/new) してください。速やかに対応します。
+> すべてのプロンプトに原作者と元投稿のリンクを記載しています。削除をご希望の権利者の方は [issue を作成](https://github.com/genspark-ai/awesome-happywan-prompts/issues/new) してください。速やかに対応します。
 
 ## README と Genspark の違い
 
@@ -47,14 +46,13 @@
 | | |
 |---|---|
 | このリポジトリのプロンプト数 | **50** |
-| Genspark で生成 | **6** |
-| 最終更新 | 2026-12-19 00:13 UTC |
+| 最終更新 | 2026-12-19 00:52 UTC |
 
 ## 注目
 
-### No. 1: Monster attack on a handheld camera (made on Genspark)
+### No. 1: Monster attack on a handheld camera
 
-![found footage](https://img.shields.io/badge/-found%20footage-blue) ![Genspark で生成](https://img.shields.io/badge/-Genspark%20%E3%81%A7%E7%94%9F%E6%88%90-black)
+![found footage](https://img.shields.io/badge/-found%20footage-blue)
 
 #### 結果
 <a href="https://cdn1.genspark.ai/user-upload-image/v1/media_home_covers/prompt-gallery-r2-happywan-found-footage-monster-preview-2b98e20b.mp4"><img src="../../assets/posters/found-footage-monster.gif" width="640"></a>
@@ -74,9 +72,9 @@ Found footage monster attack. A giant monster smashes skyscrapers in a big city 
 
 ---
 
-### No. 2: Mech and kaiju at a San Francisco intersection (made on Genspark)
+### No. 2: Mech and kaiju at a San Francisco intersection
 
-![action / kaiju](https://img.shields.io/badge/-action%20/%20kaiju-blue) ![Genspark で生成](https://img.shields.io/badge/-Genspark%20%E3%81%A7%E7%94%9F%E6%88%90-black)
+![action / kaiju](https://img.shields.io/badge/-action%20/%20kaiju-blue)
 
 #### 結果
 <a href="https://cdn1.genspark.ai/user-upload-image/v1/media_home_covers/prompt-gallery-r2-happywan-mech-kaiju-sf-d61ae74c.mp4"><img src="../../assets/posters/mech-kaiju-sf.gif" width="640"></a>
@@ -96,9 +94,9 @@ Real-time, nine-shot 2.39:1 sequence in overcast downtown San Francisco: a batte
 
 ---
 
-### No. 3: A wave above the skyline (made on Genspark)
+### No. 3: A wave above the skyline
 
-![disaster](https://img.shields.io/badge/-disaster-blue) ![Genspark で生成](https://img.shields.io/badge/-Genspark%20%E3%81%A7%E7%94%9F%E6%88%90-black)
+![disaster](https://img.shields.io/badge/-disaster-blue)
 
 #### 結果
 <a href="https://cdn1.genspark.ai/user-upload-image/v1/media_home_covers/prompt-gallery-r2-happywan-wave-skyline-preview-87fd969c.mp4"><img src="../../assets/posters/wave-skyline.gif" width="640"></a>
@@ -118,9 +116,9 @@ Real-time, nine-shot 2.39:1 sequence in overcast downtown San Francisco: a batte
 
 ---
 
-### No. 4: A falcon dives through the market (made on Genspark)
+### No. 4: A falcon dives through the market
 
-![one-take FPV](https://img.shields.io/badge/-one--take%20FPV-blue) ![Genspark で生成](https://img.shields.io/badge/-Genspark%20%E3%81%A7%E7%94%9F%E6%88%90-black)
+![one-take FPV](https://img.shields.io/badge/-one--take%20FPV-blue)
 
 #### 結果
 <a href="https://cdn1.genspark.ai/user-upload-image/v1/media_home_covers/prompt-gallery-r2-happywan-falcon-market-dive-preview-d584b8db.mp4"><img src="../../assets/posters/falcon-market-dive.gif" width="640"></a>
@@ -163,9 +161,9 @@ AVOID: cuts, changing bird species or color, extra wings, morphing feathers, a c
 
 ---
 
-### No. 5: A red paper boat (made on Genspark)
+### No. 5: A red paper boat
 
-![one-take](https://img.shields.io/badge/-one--take-blue) ![Genspark で生成](https://img.shields.io/badge/-Genspark%20%E3%81%A7%E7%94%9F%E6%88%90-black)
+![one-take](https://img.shields.io/badge/-one--take-blue)
 
 #### 結果
 <a href="https://cdn1.genspark.ai/user-upload-image/v1/media_home_covers/prompt-gallery-r2-happywan-red-paper-boat-44679140.mp4"><img src="../../assets/posters/red-paper-boat.gif" width="640"></a>
@@ -214,9 +212,9 @@ CONSTRAINTS: no cuts, no music, no text on screen, no logos or brand marks.
 
 ---
 
-### No. 6: Sneaker commercial on a wet rooftop (made on Genspark)
+### No. 6: Sneaker commercial on a wet rooftop
 
-![product ad](https://img.shields.io/badge/-product%20ad-blue) ![Genspark で生成](https://img.shields.io/badge/-Genspark%20%E3%81%A7%E7%94%9F%E6%88%90-black)
+![product ad](https://img.shields.io/badge/-product%20ad-blue)
 
 #### 結果
 <a href="https://cdn1.genspark.ai/user-upload-image/v1/media_home_covers/prompt-gallery-r2-happywan-product-ad-sneaker-preview-56f34ce4.mp4"><img src="../../assets/posters/product-ad-sneaker.gif" width="640"></a>

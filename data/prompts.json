@@ -1,7 +1,7 @@
 [
  {
   "id": "gs-found-footage-monster",
-  "title": "Monster attack on a handheld camera (made on Genspark)",
+  "title": "Monster attack on a handheld camera",
   "category": "found footage",
   "prompt": "Found footage monster attack. A giant monster smashes skyscrapers in a big city while panicked people scatter and run past the handheld camera in smoke and dust. Helicopters fire rockets, tanks shoot and soldiers fire from the streets, and the chaos escalates through fast cuts.",
   "author": "@peter6759",
@@ -15,7 +15,7 @@
  },
  {
   "id": "gs-mech-kaiju-sf",
-  "title": "Mech and kaiju at a San Francisco intersection (made on Genspark)",
+  "title": "Mech and kaiju at a San Francisco intersection",
   "category": "action / kaiju",
   "prompt": "Real-time, nine-shot 2.39:1 sequence in overcast downtown San Francisco: a battered red mech with a round shield and a gray horn-plated quadruped kaiju, both 180 metres tall and level with fifty-story rooftops, smash through the towers and square off at an intersection. Shoot it as witnessed footage, alternating shaky handheld telephoto from afar with street-level and helicopter views, where every camera jolt has a physical cause and falling slabs, hanging dust and pressure waves sell the scale across cuts",
   "author": "@adilinthewild",
@@ -29,7 +29,7 @@
  },
  {
   "id": "gs-wave-skyline",
-  "title": "A wave above the skyline (made on Genspark)",
+  "title": "A wave above the skyline",
   "category": "disaster",
   "prompt": "45-second disaster blockbuster: a wave three times taller than the skyline eats a coastal megacity in fourteen hard cuts, swatting a cargo ship into a tower, swallowing a news helicopter and blasting a whole office out of its own windows, then drops to dead silence on a woman at a high window whispering \"I love you\" as the water fills the glass.",
   "author": "@adilinthewild",
@@ -43,7 +43,7 @@
  },
  {
   "id": "gs-falcon-market-dive",
-  "title": "A falcon dives through the market (made on Genspark)",
+  "title": "A falcon dives through the market",
   "category": "one-take FPV",
   "prompt": "FORMAT: 45-second single continuous take, no cuts, 16:9, photorealistic live-action nature-documentary cinematography mixed with FPV drone footage. One unbroken camera move from start to end.\n\nSUBJECT: a dark, almost black peregrine falcon with slate-grey wings, a pale speckled chest, yellow feet and a sharp yellow eye-ring. The same bird in every second, same markings, same size.\n\nSETTING: a fictional modern desert city at sunrise: glass skyscrapers, a dense old market quarter below with fabric awnings and hanging lanterns, and the desert horizon glowing orange.\n\n[00:00–00:06] Extreme macro of the falcon's eye as it perches on the steel edge of a skyscraper rooftop, 300 meters up. Its eye reflects the sunrise. Wind ruffles the tiny feathers. The camera slowly pulls back to reveal the bird, the ledge and the vertical drop below.\n[00:06–00:12] The falcon leans forward and drops off the ledge. The camera falls with it, staying one meter behind its tail.\n[00:12–00:22] The falcon folds its wings into a teardrop shape and dives vertically down between two glass towers. The camera stays locked on it, accelerating. The towers' mirrored windows streak past, reflecting the bird and the orange sky. Speed lines of dust and light.\n[00:22–00:30] Ten meters above the street, the falcon opens its wings and pulls out of the dive into level flight, skimming over the market quarter. It weaves through colorful fabric awnings and strings of lanterns. People below look up and duck, a vendor drops a basket of oranges, pigeons scatter.\n[00:30–00:38] It rises along a sunlit stone tower, spiraling upward. The camera orbits with it as the whole city and desert open up below.\n[00:38–00:45] On a rooftop terrace, a falconer in a dark leather jacket raises a thick leather glove. The falcon lands on it with wings spread wide, then folds them. The camera pushes in until the falcon's eye fills the frame again, matching the first shot.\n\nCAMERA: one unbroken move with realistic FPV drone inertia, motion blur at high speed, natural stabilization, no cuts, no teleporting, no speed ramps that break physics.\n\nAUDIO: high-altitude wind, the falcon's sharp cry at 00:05, a rising roar of wind during the dive, glass towers whooshing past, the market's sounds (voices, clanging, pigeons flapping) fading in and out with Doppler, wind settling, a leather glove creak and feathers rustling on the landing. No music, no voiceover.\n\nAVOID: cuts, changing bird species or color, extra wings, morphing feathers, a cartoon look, text, logos, watermarks.",
   "author": "@AITutorZone",
@@ -57,7 +57,7 @@
  },
  {
   "id": "gs-red-paper-boat",
-  "title": "A red paper boat (made on Genspark)",
+  "title": "A red paper boat",
   "category": "one-take",
   "prompt": "STYLE + CAMERA: 16:9. One continuous take, 45 seconds, no cuts. Photoreal documentary footage shot at ground level on a cinema camera with a 28mm lens, the lens a few centimetres above the wet cobblestones, moving alongside the gutter in real time. Overcast afternoon rain, true-to-life colour, wet reflections on stone, real water physics: water curls around obstacles, splashes have weight, wet paper sags and darkens.\n\nSETTING: an old European market street in heavy rain. A fruit stall with crates of oranges under a red-and-white striped canvas awning. A stone gutter runs along the kerb and ends in a shallow puddle beside an iron drain grate.\n\nCHARACTERS:\nThe vendor: Scandinavian woman, early 20s, damp blonde hair tied back, bright yellow rain jacket, green rubber boots.\nA delivery man pushing a rolling cart stacked with wooden crates.\nA cyclist in a dark rain cape on a black bicycle.\n\nPROP: one small red paper boat, folded from a single sheet. The same boat, the same red, from 0s to the end.\n\nTIMELINE:\n0-4s [Ground level, wide, the gutter in the foreground] Rain hammers the striped awning. Its canvas sags in a heavy, quivering belly of pooled water. The red paper boat sits stranded on the wet stone at the edge of the gutter.\n4-7s [Continuous] One corner of the awning tips. A thick sheet of water dumps into the gutter with a heavy slap. The surge lifts the red boat and launches it down the gutter.\n7-15s [Ground-level tracking alongside the gutter, moving left to right at water height] The boat rides the current, turning slowly. The water curls around a cobblestone, a bottle cap and a fallen leaf. Rain dimples the surface.\n15-19s [Continuous] The delivery cart rolls across between the camera and the gutter; for one full second its crates hide the boat completely. The boat reappears on the other side, still upright.\n19-25s [Continuous] Ahead, the bicycle rolls through the gutter water. Its bell rings once. Its wake sends a ripple that rocks the boat hard sideways; the wet paper sags at one corner, but the fold holds.\n25-33s [Ground level, wide] The gutter opens into a shallow puddle beside the iron drain grate. The current slows. The boat drifts, turning, toward the grate.\n33-39s [Close, at water height] The rain eases. A hand in a yellow sleeve reaches into frame and lifts the boat out of the shallow water a few centimetres from the grate, still folded, dripping.\n39-45s [The camera rises to eye level with her] The vendor stands up, shakes the water off the boat, and sets it on top of her crate of oranges under the awning. She smiles at it.\n\nAUDIO: steady rain drumming on canvas, the strained creak of the awning, one heavy slap of dumped water at 5 seconds, rushing gutter water, the cart's wheels rattling over cobblestones, bicycle tyres hissing through water, one bright bicycle bell ring at 21 seconds, water dripping from the boat as she lifts it, the rain easing. No music.\n\nCONSISTENCY: one red paper boat, folded, from 0s to the end. The awning stays red and white. The vendor's jacket stays bright yellow. The boat always travels left to right.\n\nCONSTRAINTS: no cuts, no music, no text on screen, no logos or brand marks.",
   "author": "@morphedai",
@@ -71,7 +71,7 @@
  },
  {
   "id": "gs-product-ad-sneaker",
-  "title": "Sneaker commercial on a wet rooftop (made on Genspark)",
+  "title": "Sneaker commercial on a wet rooftop",
   "category": "product ad",
   "prompt": "FORMAT: 15-second vertical product commercial, photoreal, premium sportswear campaign look, shot on a cinema camera, crisp natural light, real physics.\n\n[0:00-0:04] Extreme close-up: a white running sneaker with a lime-green sole lands on a wet rooftop at dawn, water droplets burst outward in slow motion, the city skyline glowing orange behind.\n[0:04-0:09] Hard cut. Low tracking shot alongside a female runner in a black training jacket as she sprints across the rooftop, the camera racing at ankle height, the sole flexing and springing with every stride.\n[0:09-0:13] Hard cut. She leaps a gap between two rooftops, the camera tilts up as she flies past the rising sun, jacket fluttering.\n[0:13-0:15] Hard cut. Locked packshot: the single sneaker standing on a wet concrete ledge, rim light, shallow depth of field, a few drops still falling.\n\nSOUND: rhythmic footsteps, splashes, a rising electronic beat that hits on the leap, then silence and one deep bass hit on the packshot. No voice-over, no on-screen text. The sneaker is a fictional unbranded design: plain smooth side panels with no stripes, no swoosh, no brand marks, no logos anywhere on the shoe or clothing, no watermarks.",
   "author": "Genspark",
