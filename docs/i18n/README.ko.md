@@ -21,6 +21,8 @@
   <a href="https://www.genspark.ai/tools/happywan-prompts?utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=gallery">갤러리</a> · <a href="#추천">추천</a> · <a href="#전체-프롬프트">전체 프롬프트</a> · <a href="https://github.com/genspark-ai/awesome-happywan-prompts/issues/new?template=submit-prompt.yml">프롬프트 제출</a> · <a href="../../CONTRIBUTING.md">기여하기</a>
 </p>
 
+<p align="center"><a href="https://github.com/genspark-ai/awesome-happywan-prompts">도움이 되었다면 ⭐ 를 눌러 주세요. 더 많은 크리에이터가 이 목록을 찾을 수 있습니다.</a></p>
+
 > 모든 프롬프트에는 원작자와 원본 게시물 링크를 표기했습니다. 삭제를 원하시는 권리자는 [issue를 남겨 주세요](https://github.com/genspark-ai/awesome-happywan-prompts/issues/new). 바로 삭제하겠습니다.
 
 ## README와 Genspark 비교
@@ -46,7 +48,7 @@
 | | |
 |---|---|
 | 이 저장소의 프롬프트 수 | **50** |
-| 마지막 업데이트 | 2026-12-20 00:14 UTC |
+| 마지막 업데이트 | 2026-12-20 00:34 UTC |
 
 ## 추천
 
@@ -2906,6 +2908,11 @@ Natural acting, realistic gestures and subtle facial expressions, spontaneous an
 **[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/happywan-prompts?id=hw-049&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-049)**
 
 ---
+
+## Genspark의 다른 프롬프트 모음
+
+- [Awesome GPT-6.3 Astra Prompts](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts): GPT-6.3 Astra가 코드로 만든 게임, 3D 장면, 애니메이션과 프롬프트
+- [GenOffice](https://github.com/genspark-ai/genoffice): 오픈소스 AI 오피스 제품군: 문서, 스프레드시트, 슬라이드, PDF에 AI 에이전트 내장
 
 ## 기여하기
 

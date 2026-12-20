@@ -29,5 +29,27 @@
    "참조 이미지 최대 50장과 참조 영상·오디오를 지원하고, 기존 영상을 편집하거나 이어서 만들 수 있습니다.",
    "Genspark Media Studio에서 바로 쓸 수 있습니다."
   ]
- }
+ },
+ "siblings": [
+  {
+   "name": "Awesome GPT-6.3 Astra Prompts",
+   "repo": "genspark-ai/awesome-gpt-6.3-astra-prompts",
+   "about": {
+    "en": "games, 3D scenes and animations that GPT-6.3 Astra built in code, with the prompts",
+    "zh": "GPT-6.3 Astra 用代码做出的游戏、3D 场景和动画，附提示词",
+    "ja": "GPT-6.3 Astra がコードで作ったゲーム、3D シーン、アニメーションとそのプロンプト",
+    "ko": "GPT-6.3 Astra가 코드로 만든 게임, 3D 장면, 애니메이션과 프롬프트"
+   }
+  },
+  {
+   "name": "GenOffice",
+   "repo": "genspark-ai/genoffice",
+   "about": {
+    "en": "the open-source AI Office suite: Docs, Sheets, Slides and PDF with a built-in AI agent",
+    "zh": "开源 AI 办公套件：文档、表格、幻灯片和 PDF，内置 AI 助手",
+    "ja": "オープンソースの AI Office スイート。ドキュメント、スプレッドシート、スライド、PDF に AI エージェントを内蔵",
+    "ko": "오픈소스 AI 오피스 제품군: 문서, 스프레드시트, 슬라이드, PDF에 AI 에이전트 내장"
+   }
+  }
+ ]
 }

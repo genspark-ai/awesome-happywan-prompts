@@ -21,6 +21,8 @@
   <a href="https://www.genspark.ai/tools/happywan-prompts?utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=gallery">图库</a> · <a href="#精选">精选</a> · <a href="#全部提示词">全部提示词</a> · <a href="https://github.com/genspark-ai/awesome-happywan-prompts/issues/new?template=submit-prompt.yml">提交提示词</a> · <a href="../../CONTRIBUTING.md">参与贡献</a>
 </p>
 
+<p align="center"><a href="https://github.com/genspark-ai/awesome-happywan-prompts">如果这份清单帮到了你，点个 ⭐ 让更多创作者看到它。</a></p>
+
 > 所有提示词都注明原作者并附原帖链接。如果你是内容所有者并希望删除，请[提交 issue](https://github.com/genspark-ai/awesome-happywan-prompts/issues/new)，我们会尽快处理。
 
 ## README 与 Genspark 对比
@@ -46,7 +48,7 @@
 | | |
 |---|---|
 | 本仓库提示词数 | **50** |
-| 最近更新 | 2026-12-20 00:14 UTC |
+| 最近更新 | 2026-12-20 00:34 UTC |
 
 ## 精选
 
@@ -2906,6 +2908,11 @@ Natural acting, realistic gestures and subtle facial expressions, spontaneous an
 **[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/happywan-prompts?id=hw-049&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-049)**
 
 ---
+
+## Genspark 的更多提示词库
+
+- [Awesome GPT-6.3 Astra Prompts](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts): GPT-6.3 Astra 用代码做出的游戏、3D 场景和动画，附提示词
+- [GenOffice](https://github.com/genspark-ai/genoffice): 开源 AI 办公套件：文档、表格、幻灯片和 PDF，内置 AI 助手
 
 ## 参与贡献
 

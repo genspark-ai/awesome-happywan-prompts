@@ -48,6 +48,8 @@ T = {
         "more": "{n} more prompts are not shown here because of GitHub's size limit.",
         "more_cta": "See every prompt on Genspark",
         "contrib": "Contribute",
+        "star_cta": "If this list saves you time, a ⭐ helps other creators find it.",
+        "more_libs": "More prompt libraries from Genspark",
         "license": "License",
         "footer": "This README is generated automatically from data/prompts.json",
         "no_prompt": "The author did not publish the full prompt. See the source post.",
@@ -82,6 +84,8 @@ T = {
         "more": "受 GitHub 篇幅限制，还有 {n} 条没有展示。",
         "more_cta": "去 Genspark 看全部提示词",
         "contrib": "参与贡献",
+        "star_cta": "如果这份清单帮到了你，点个 ⭐ 让更多创作者看到它。",
+        "more_libs": "Genspark 的更多提示词库",
         "license": "许可",
         "footer": "本 README 由 data/prompts.json 自动生成",
         "no_prompt": "作者没有公开完整提示词，请看原帖。",
@@ -116,6 +120,8 @@ T = {
         "more": "GitHub の文字数制限のため、ほかに {n} 件は表示していません。",
         "more_cta": "Genspark ですべて見る",
         "contrib": "コントリビュート",
+        "star_cta": "役に立ったら ⭐ をお願いします。ほかのクリエイターにも届きやすくなります。",
+        "more_libs": "Genspark のほかのプロンプト集",
         "license": "ライセンス",
         "footer": "この README は data/prompts.json から自動生成されています",
         "no_prompt": "作者はプロンプト全文を公開していません。元投稿をご覧ください。",
@@ -150,6 +156,8 @@ T = {
         "more": "GitHub 용량 제한 때문에 {n}개는 여기 표시하지 않았습니다.",
         "more_cta": "Genspark에서 전체 보기",
         "contrib": "기여하기",
+        "star_cta": "도움이 되었다면 ⭐ 를 눌러 주세요. 더 많은 크리에이터가 이 목록을 찾을 수 있습니다.",
+        "more_libs": "Genspark의 다른 프롬프트 모음",
         "license": "라이선스",
         "footer": "이 README는 data/prompts.json에서 자동 생성됩니다",
         "no_prompt": "작성자가 전체 프롬프트를 공개하지 않았습니다. 원본 게시물을 확인하세요.",
@@ -294,6 +302,7 @@ def render(cfg: dict, items: list, lang: str) -> str:
         f'<a href="{rel(prefix, "CONTRIBUTING.md")}">{t["contrib"]}</a>',
     ]
     lines += ['<p align="center">', "  " + " · ".join(n for n in nav if n), "</p>", ""]
+    lines += [f'<p align="center"><a href="https://github.com/{slug}">{t["star_cta"]}</a></p>', ""]
     lines += [f"> {t['copyright'].format(issues=issues)}", ""]
 
     lines += [f"## {t['cmp_title']}", "", f"**[{t['gallery']} →]({gallery})**", ""]
@@ -316,6 +325,11 @@ def render(cfg: dict, items: list, lang: str) -> str:
         no += 1
     if total > MAX_ITEMS:
         lines += [f"### {t['more'].format(n=total - MAX_ITEMS)}", "", f"**[{t['more_cta']} →]({gallery})**", ""]
+    siblings = cfg.get("siblings", [])
+    if siblings:
+        lines += [f"## {t['more_libs']}", ""]
+        lines += [f"- [{s['name']}](https://github.com/{s['repo']}): {s['about'][lang]}" for s in siblings]
+        lines += [""]
     lines += [f"## {t['contrib']}", "", t["contrib_body"].format(model=model, submit=submit, guide=rel(prefix, "CONTRIBUTING.md")), ""]
     lines += [f"## {t['license']}", "", t["license_body"].format(license=rel(prefix, "LICENSE")), ""]
     lines += ["---", "", f'<p align="center"><sub>{t["footer"]} · <a href="https://www.genspark.ai">Genspark</a> · <a href="https://x.com/genspark_ai">@genspark_ai</a></sub></p>', ""]

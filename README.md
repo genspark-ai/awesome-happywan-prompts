@@ -21,6 +21,8 @@
   <a href="https://www.genspark.ai/tools/happywan-prompts?utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=gallery">Gallery</a> · <a href="#featured">Featured</a> · <a href="#all-prompts">All prompts</a> · <a href="https://github.com/genspark-ai/awesome-happywan-prompts/issues/new?template=submit-prompt.yml">Submit a prompt</a> · <a href="CONTRIBUTING.md">Contribute</a>
 </p>
 
+<p align="center"><a href="https://github.com/genspark-ai/awesome-happywan-prompts">If this list saves you time, a ⭐ helps other creators find it.</a></p>
+
 > All prompts are credited to their original authors and linked to the source post. If you own content here and want it removed, [open an issue](https://github.com/genspark-ai/awesome-happywan-prompts/issues/new) and we will take it down promptly.
 
 ## README vs Genspark
@@ -46,7 +48,7 @@
 | | |
 |---|---|
 | Prompts in this repo | **50** |
-| Last updated | 2026-12-20 00:14 UTC |
+| Last updated | 2026-12-20 00:34 UTC |
 
 ## Featured
 
@@ -2906,6 +2908,11 @@ Natural acting, realistic gestures and subtle facial expressions, spontaneous an
 **[Try this prompt on Genspark →](https://www.genspark.ai/tools/happywan-prompts?id=hw-049&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-049)**
 
 ---
+
+## More prompt libraries from Genspark
+
+- [Awesome GPT-6.3 Astra Prompts](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts): games, 3D scenes and animations that GPT-6.3 Astra built in code, with the prompts
+- [GenOffice](https://github.com/genspark-ai/genoffice): the open-source AI Office suite: Docs, Sheets, Slides and PDF with a built-in AI agent
 
 ## Contribute
 

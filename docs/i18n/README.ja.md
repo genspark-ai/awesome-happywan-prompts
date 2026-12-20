@@ -21,6 +21,8 @@
   <a href="https://www.genspark.ai/tools/happywan-prompts?utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=gallery">ギャラリー</a> · <a href="#注目">注目</a> · <a href="#すべてのプロンプト">すべてのプロンプト</a> · <a href="https://github.com/genspark-ai/awesome-happywan-prompts/issues/new?template=submit-prompt.yml">プロンプトを投稿</a> · <a href="../../CONTRIBUTING.md">コントリビュート</a>
 </p>
 
+<p align="center"><a href="https://github.com/genspark-ai/awesome-happywan-prompts">役に立ったら ⭐ をお願いします。ほかのクリエイターにも届きやすくなります。</a></p>
+
 > すべてのプロンプトに原作者と元投稿のリンクを記載しています。削除をご希望の権利者の方は [issue を作成](https://github.com/genspark-ai/awesome-happywan-prompts/issues/new) してください。速やかに対応します。
 
 ## README と Genspark の違い
@@ -46,7 +48,7 @@
 | | |
 |---|---|
 | このリポジトリのプロンプト数 | **50** |
-| 最終更新 | 2026-12-20 00:14 UTC |
+| 最終更新 | 2026-12-20 00:34 UTC |
 
 ## 注目
 
@@ -2906,6 +2908,11 @@ Natural acting, realistic gestures and subtle facial expressions, spontaneous an
 **[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/happywan-prompts?id=hw-049&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-049)**
 
 ---
+
+## Genspark のほかのプロンプト集
+
+- [Awesome GPT-6.3 Astra Prompts](https://github.com/genspark-ai/awesome-gpt-6.3-astra-prompts): GPT-6.3 Astra がコードで作ったゲーム、3D シーン、アニメーションとそのプロンプト
+- [GenOffice](https://github.com/genspark-ai/genoffice): オープンソースの AI Office スイート。ドキュメント、スプレッドシート、スライド、PDF に AI エージェントを内蔵
 
 ## コントリビュート
 
