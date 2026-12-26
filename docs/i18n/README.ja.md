@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-50-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-52-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-happywan-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-happywan-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 閲覧 | リスト | 絞り込みできるギャラリー |
 | プロンプトを実行 | コピー＆ペースト | ワンクリック、入力済み |
 | 編集・アレンジ | - | 一行変えて再生成 |
-| プロンプト数 | 上位 120 件 | 全 50+ 件 |
+| プロンプト数 | 上位 120 件 | 全 52+ 件 |
 
 ## HappyWan とは？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| このリポジトリのプロンプト数 | **50** |
-| 最終更新 | 2026-12-26 00:14 UTC |
+| このリポジトリのプロンプト数 | **52** |
+| 最終更新 | 2026-12-26 02:22 UTC |
 
 ## 注目
 
@@ -2906,6 +2906,234 @@ Natural acting, realistic gestures and subtle facial expressions, spontaneous an
 **作者:** [@EricKerArt](https://x.com/EricKerArt) | **元投稿:** [元投稿](https://x.com/EricKerArt/status/2129996935050539457)
 
 **[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/happywan-prompts?id=hw-049&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-049)**
+
+---
+
+### No. 51: Behind the scenes of a 1970s retro fashion film
+
+![cinematic short](https://img.shields.io/badge/-cinematic%20short-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-050.mp4"><img src="../../assets/posters/hw-050.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-050.mp4) · [Genspark で見る](https://www.genspark.ai/tools/happywan-prompts?id=hw-050&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-050)
+
+#### プロンプト
+<details><summary>Create a 45 second cinematic behind the scenes documentary for a surreal retro fashion short film titled "The Art of Doing Nothing."
+
+Aspect ratio 16:9, photorealistic, premium filmmaking documentary aesthetic.
+
+REFERENCE HIERARCHY:
+
+@.Image1 Exact female character identity, blue ...</summary>
+
+```text
+Create a 45 second cinematic behind the scenes documentary for a surreal retro fashion short film titled "The Art of Doing Nothing."
+
+Aspect ratio 16:9, photorealistic, premium filmmaking documentary aesthetic.
+
+REFERENCE HIERARCHY:
+
+@.Image1 Exact female character identity, blue eyes, freckles, glossy black bob hairstyle, makeup and wardrobe.
+
+@.Image2 Original bedroom and drawing room production design, furniture, floral textiles, lighting and retro color palette.
+
+@.Image3 Original sixframe storyboard, used only as a filmmaking planning reference. Ignore the outdated sunglasses and facial identity.
+
+@.Image4 Behind thescenes production crew, equipment, director's appearance and documentary composition.
+
+MAIN CHARACTER:
+
+The same blue eyed female protagonist from the original film is now both the director and the presenter of this making of documentary.
+
+She wears the same lavender blue structured blazer, floral high neck blouse and dusty mauve trousers. No glasses or sunglasses.
+
+She speaks naturally and confidently, occasionally smiling, making spontaneous hand gestures and maintaining friendly eye contact with the documentary camera.
+
+PRODUCTION CREW:
+
+A realistic professional film crew consisting of a cinematographer, camera operator, focus puller, lighting technicians, production designer, makeup artist, sound recordist and production assistant.
+
+The crew actively works throughout the documentary, adjusting cinema cameras, positioning lighting equipment, reviewing storyboards, checking monitors and preparing the set.
+
+Include realistic cinema cameras, C stands, softboxes, boom microphones, production monitors, equipment cases, cables, clapperboards and a lightweight demonstration head-mounted camera rig.
+
+VISUAL STYLE:
+Preserve the original film's rich 1970s retro environment, mustard yellow walls, turquoise floral furniture, walnut interiors, golden velvet bedding and patterned curtains.
+
+Warm amber highlights, natural skin tones, soft teal shadows, subtle analog film grain, cinematic depth of field and gentle highlight halation.
+
+The film set features modern filmmaking equipment within the vintage production environment.
+
+CAMERA DIRECTION:
+Use smooth, slow documentary camera movement. Follow the director naturally as she walks through the production set.
+
+Alternate between medium tracking shots, intimate close ups, over the shoulder shots and cinematic insert shots of the crew working.
+
+Do not use the rigid head-locked camera for the documentary itself, except during a short technical demonstration.
+
+TIMELINE:
+
+00–05 SECONDS — OPENING HOOK
+
+Open with the director standing beside a professional cinema camera while the production crew prepares the retro bedroom behind her.
+
+She looks directly into the documentary camera and says with a subtle smile:
+
+"How do you make the world move without moving the face?"
+
+She gestures toward the camera rig.
+
+05–12 SECONDS — CHARACTER DESIGN
+
+The director walks slowly toward a production table displaying the character reference sheet.
+
+A makeup artist and wardrobe stylist are working nearby.
+
+The director picks up the character reference sheet and explains:
+
+"We started with the character. Every detail, from her eyes to her wardrobe, had to stay consistent."
+
+Show cinematic close-up inserts of the character sheet, fabric samples and makeup materials.
+
+12–20 SECONDS — PRODUCTION DESIGN
+
+The director walks through the retro bedroom alongside the production designer.
+
+Lighting technicians adjust warm studio lights while another crew member arranges the golden velvet bedding.
+
+She gestures toward the room and says:
+
+"Then we designed the world around her. Mustard walls, floral furniture, warm lighting, and a timeless seventies palette."
+
+Show beautiful inserts of the bedroom, practical lamps, floral textiles and production design board.
+
+20–30 SECONDS — CAMERA MOVEMENT EXPLANATION
+
+The director approaches the cinematographer, who demonstrates a lightweight head-locked camera rig.
+
+She points toward the rig and explains:
+
+"The camera is locked to the character. When she moves, it moves with her. Her face stays in place while the world rotates around her."
+
+Show a brief demonstration of the director slowly reclining and rising while the attached camera maintains its relative angle and distance from her face.
+
+Cut to the production monitor showing the resulting perspective.
+
+The movement is smooth, physically accurate and deliberate.
+
+30–38 SECONDS — STORYBOARD AND FILMING
+
+The director walks into the drawing room where the crew prepares the turquoise floral divan.
+
+She reviews the six-frame storyboard with the cinematographer and gives a small directing gesture.
+
+She says:
+
+"The storyboard mapped every movement. We turned those six frames into one continuous cinematic journey."
+
+Show the camera operator preparing for the shot, the sound recordist positioning the boom microphone and the assistant holding a clapperboard.
+
+38–45 SECONDS — FINAL PAYOFF
+
+The director stands beside the floral divan, surrounded by her production crew.
+
+She looks directly into the documentary camera and says with a completely serious expression:
+
+"All this work, just to make a film about doing nothing."
+
+She smiles subtly.
+
+The crew shares a natural moment of laughter.
+
+The camera slowly pulls backward, revealing the entire production set, lighting equipment, cinema cameras and crew.
+
+End with an elegant cinematic wide shot.
+
+AUDIO:
+
+Natural synchronized English dialogue with a confident, warm female voice.
+
+Subtle vintage lounge jazz featuring brushed drums, upright bass and soft electric piano.
+
+Authentic production-set ambience, quiet crew conversations, footsteps, fabric rustling and camera equipment sounds.
+
+Keep dialogue clear above the background music.
+
+STRICT CONSISTENCY:
+
+Preserve the exact female character identity throughout.
+Maintain blue eyes, identical hairstyle and wardrobe.
+Keep the original production design and color grading consistent.
+Natural human gestures and facial expressions.
+Realistic professional film equipment.
+No duplicated crew members, distorted hands, floating equipment or facial morphing.
+No rapid camera movements, exaggerated acting or artificial transitions.
+No subtitles, watermarks or random on-screen text.
+
+The final result should feel like an authentic, intimate filmmaking documentary for a high-end fashion film, featuring the film's own protagonist as its director.
+```
+
+</details>
+
+**ここがいい:** A 45-second making-of with a presenter who stays consistent across six timed sections, dialogue included; the full prompt is shared.
+
+**作者:** [@bmx_ai13](https://x.com/bmx_ai13) | **元投稿:** [元投稿](https://x.com/bmx_ai13/status/2133741639709671518)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/happywan-prompts?id=hw-050&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-050)**
+
+---
+
+### No. 52: A Christmas livestream host in one take (fill-in prompt template)
+
+![UGC / talking selfie](https://img.shields.io/badge/-UGC%20/%20talking%20selfie-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-051.mp4"><img src="../../assets/posters/hw-051.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-051.mp4) · [Genspark で見る](https://www.genspark.ai/tools/happywan-prompts?id=hw-051&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-051)
+
+#### プロンプト
+```text
+【基础设置】
+@图1 为首帧，竖屏 9:16，【时长】秒，单个连续镜头，全程不切镜
+
+【人物】
+【年龄 / 发型 / 服装 / 配饰】，坐在桌前对着手机直播
+全程同一张脸、同一套衣服、同一个发型，配饰位置不变
+
+【场景与镜头】
+【场景】，暖色室内光，主光从侧前方打来
+手机前置镜头视角，固定机位，只允许轻微手持晃动
+浅景深，背景【圣诞树 / 灯串 / 书架】柔和虚化
+
+【真实感】
+皮肤有真实纹理和细小瑕疵，不磨皮、不塑料感
+自然眨眼，说话带呼吸、停顿和语气词，偶尔笑场
+视线大部分看镜头，偶尔瞟一眼屏幕上的弹幕
+手部动作自然，手指数量正确、不粘连
+
+【分镜】每段写清：时间 + 台词 + 表情 + 动作，上一段结束的姿势就是下一段开始的姿势
+0-2s   开场：开播前的小动作（哼歌 / 整理头发），抬眼看到镜头，笑一下
+2-7s   钩子：一句抓人的开场白，配一个表情（挑眉 / 歪头）
+7-12s  拉近：身体前倾凑近镜头，脸部大特写，说一句互动台词
+12-30s 正题：读弹幕、欢迎新人、感谢礼物，每句配一个手势
+30-40s 收尾：坐回原位，温柔看镜头说结束语，微笑停住
+
+【声音】
+【年龄 / 性别 / 声线】，语速 4-5 字每秒，口型和台词逐字对上
+保留轻微房间混响，不加背景音乐、不加音效
+
+【禁止】
+画面中不出现任何文字、字幕、水印、logo
+人物不变脸、不换衣服，不出现第二个人
+```
+
+**ここがいい:** A 38-second talking host from one image and a script; the author shares the reusable template rather than the exact script.
+
+**作者:** [@Lonely__MH](https://x.com/Lonely__MH) | **元投稿:** [元投稿](https://x.com/Lonely__MH/status/2135986361538887834)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/happywan-prompts?id=hw-051&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-051)**
 
 ---
 
