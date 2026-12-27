@@ -797,5 +797,20 @@
   "source_video_url": "https://video.twimg.com/amplify_video/2135985149775093760/vid/avc1/1080x1920/oiI52LBa-qVxkSCd.mp4?tag=29",
   "local_poster": "assets/posters/hw-051.jpg",
   "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135985149775093760/img/c2QbvvEoGmtM_Sk2.jpg"
+ },
+ {
+  "id": "hw-052",
+  "title": "Slime transformation: a character pops out of a stretchy blob limb by limb",
+  "category": "character consistency",
+  "prompt": "Use @[character ref] as the sole and exact character reference. Preserve identity, anatomy, proportions, outfit, accessories, colors and visual style.\n\nCreate a fast, hypnotic cinematic transformation in empty 3D space. Begin with a single amorphous, highly elastic slime mass composed entirely of the reference character's color palette, with its colors swirling and folding together.\n\nThe slime bulges outward as if something is pushing from within. It stretches, twists, strains and wobbles under increasing tension until POP! A fully formed arm snaps into existence.\n\nRepeat sequentially with the other arm, one leg, the other leg and finally the head. Each emergence follows a satisfying rhythm: pushing, extreme stretching, twisting, tension, sudden pop and elastic recoil.\n\nBefore each pop, the protrusion remains amorphous slime. At the moment of release, it instantly resolves into the character's exact anatomy, clothing, colors and materials. Previously formed limbs actively move, pull and twist the remaining slime, helping trigger subsequent transformations.\n\nUse exaggerated squash-and-stretch, rubber-like elasticity, viscous resistance, energetic recoil and satisfying popping sounds. The entire mass reacts dynamically to every emergence.\n\nThe camera is an active part of the choreography. Use aggressive sweeping arcs, rapid spiraling orbits, whip pans, sudden direction changes, extreme macro fly-bys and dramatic push-ins and pullbacks. Chase each stretching protrusion, briefly stabilize at peak tension, then accelerate with its explosive release. Continuously change perspective, elevation and distance while keeping every transformation readable.\n\nThe head emerges last with an especially dramatic stretch and pop. The remaining central slime undergoes a powerful contraction and snaps into the finished torso.\n\nFinish with a rapid full-body camera orbit and an energetic pullback as the completed character performs a dynamic, personality-driven motion.",
+  "author": "@aimikoda",
+  "source_url": "https://x.com/aimikoda/status/2136820658948440190",
+  "why": "A 15-second transformation with elastic timing and an active camera, built from one character reference; the full prompt is shared.",
+  "featured": false,
+  "generated_by_genspark": false,
+  "video_url": "https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-052.mp4",
+  "source_video_url": "https://video.twimg.com/amplify_video/2136820482783510529/vid/avc1/1280x720/AK8N9QBX33YLPux6.mp4?tag=29",
+  "local_poster": "assets/posters/hw-052.jpg",
+  "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136820482783510529/img/QahmvifOzCzYEsYv.jpg"
  }
 ]
