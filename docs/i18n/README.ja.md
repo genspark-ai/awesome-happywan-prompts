@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-52-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-53-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-happywan-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-happywan-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 閲覧 | リスト | 絞り込みできるギャラリー |
 | プロンプトを実行 | コピー＆ペースト | ワンクリック、入力済み |
 | 編集・アレンジ | - | 一行変えて再生成 |
-| プロンプト数 | 上位 120 件 | 全 52+ 件 |
+| プロンプト数 | 上位 120 件 | 全 53+ 件 |
 
 ## HappyWan とは？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| このリポジトリのプロンプト数 | **52** |
-| 最終更新 | 2026-12-27 00:15 UTC |
+| このリポジトリのプロンプト数 | **53** |
+| 最終更新 | 2026-12-27 02:07 UTC |
 
 ## 注目
 
@@ -3134,6 +3134,50 @@ The final result should feel like an authentic, intimate filmmaking documentary 
 **作者:** [@Lonely__MH](https://x.com/Lonely__MH) | **元投稿:** [元投稿](https://x.com/Lonely__MH/status/2135986361538887834)
 
 **[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/happywan-prompts?id=hw-051&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-051)**
+
+---
+
+### No. 53: Slime transformation: a character pops out of a stretchy blob limb by limb
+
+![character consistency](https://img.shields.io/badge/-character%20consistency-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-052.mp4"><img src="../../assets/posters/hw-052.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-052.mp4) · [Genspark で見る](https://www.genspark.ai/tools/happywan-prompts?id=hw-052&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-052)
+
+#### プロンプト
+<details><summary>Use @[character ref] as the sole and exact character reference. Preserve identity, anatomy, proportions, outfit, accessories, colors and visual style.
+
+Create a fast, hypnotic cinematic transformation in empty 3D space. Begin with a single amorphous, highly elastic slime mass com ...</summary>
+
+```text
+Use @[character ref] as the sole and exact character reference. Preserve identity, anatomy, proportions, outfit, accessories, colors and visual style.
+
+Create a fast, hypnotic cinematic transformation in empty 3D space. Begin with a single amorphous, highly elastic slime mass composed entirely of the reference character's color palette, with its colors swirling and folding together.
+
+The slime bulges outward as if something is pushing from within. It stretches, twists, strains and wobbles under increasing tension until POP! A fully formed arm snaps into existence.
+
+Repeat sequentially with the other arm, one leg, the other leg and finally the head. Each emergence follows a satisfying rhythm: pushing, extreme stretching, twisting, tension, sudden pop and elastic recoil.
+
+Before each pop, the protrusion remains amorphous slime. At the moment of release, it instantly resolves into the character's exact anatomy, clothing, colors and materials. Previously formed limbs actively move, pull and twist the remaining slime, helping trigger subsequent transformations.
+
+Use exaggerated squash-and-stretch, rubber-like elasticity, viscous resistance, energetic recoil and satisfying popping sounds. The entire mass reacts dynamically to every emergence.
+
+The camera is an active part of the choreography. Use aggressive sweeping arcs, rapid spiraling orbits, whip pans, sudden direction changes, extreme macro fly-bys and dramatic push-ins and pullbacks. Chase each stretching protrusion, briefly stabilize at peak tension, then accelerate with its explosive release. Continuously change perspective, elevation and distance while keeping every transformation readable.
+
+The head emerges last with an especially dramatic stretch and pop. The remaining central slime undergoes a powerful contraction and snaps into the finished torso.
+
+Finish with a rapid full-body camera orbit and an energetic pullback as the completed character performs a dynamic, personality-driven motion.
+```
+
+</details>
+
+**ここがいい:** A 15-second transformation with elastic timing and an active camera, built from one character reference; the full prompt is shared.
+
+**作者:** [@aimikoda](https://x.com/aimikoda) | **元投稿:** [元投稿](https://x.com/aimikoda/status/2136820658948440190)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/happywan-prompts?id=hw-052&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-052)**
 
 ---
 
