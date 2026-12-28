@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-53-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-54-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-happywan-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-happywan-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 閲覧 | リスト | 絞り込みできるギャラリー |
 | プロンプトを実行 | コピー＆ペースト | ワンクリック、入力済み |
 | 編集・アレンジ | - | 一行変えて再生成 |
-| プロンプト数 | 上位 120 件 | 全 53+ 件 |
+| プロンプト数 | 上位 120 件 | 全 54+ 件 |
 
 ## HappyWan とは？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| このリポジトリのプロンプト数 | **53** |
-| 最終更新 | 2026-12-28 00:16 UTC |
+| このリポジトリのプロンプト数 | **54** |
+| 最終更新 | 2026-12-28 02:24 UTC |
 
 ## 注目
 
@@ -3178,6 +3178,193 @@ Finish with a rapid full-body camera orbit and an energetic pullback as the comp
 **作者:** [@aimikoda](https://x.com/aimikoda) | **元投稿:** [元投稿](https://x.com/aimikoda/status/2136820658948440190)
 
 **[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/happywan-prompts?id=hw-052&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-052)**
+
+---
+
+### No. 54: Apollo 11 as a 45-second paper cut-out documentary
+
+![stop-motion / animation](https://img.shields.io/badge/-stop--motion%20/%20animation-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-053.mp4"><img src="../../assets/posters/hw-053.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-053.mp4) · [Genspark で見る](https://www.genspark.ai/tools/happywan-prompts?id=hw-053&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-053)
+
+#### プロンプト
+<details><summary>Create an EXACTLY 45-second cinematic, high-end handcrafted PAPER CUT-OUT ANIMATION DOCUMENTARY titled “THE DAY HUMANITY REACHED THE MOON.”
+
+A historically grounded visual recreation of NASA’s Apollo 11 mission in July 1969, documenting humanity’s first successful crewed lunar la ...</summary>
+
+```text
+Create an EXACTLY 45-second cinematic, high-end handcrafted PAPER CUT-OUT ANIMATION DOCUMENTARY titled “THE DAY HUMANITY REACHED THE MOON.”
+
+A historically grounded visual recreation of NASA’s Apollo 11 mission in July 1969, documenting humanity’s first successful crewed lunar landing. Preserve historical authenticity in spacecraft design, astronaut suits, mission equipment, environments and timeline. No fictional events or invented historical dialogue. Vertical 9:16 composition, designed for YouTube Shorts, TikTok and Instagram Reels.
+
+CHARACTERS:
+
+Three historically recognizable Apollo 11 astronauts represented through original handcrafted paper cut-out character designs:
+
+* Neil Armstrong: mission commander, white Apollo spacesuit, detailed paper helmet and gold visor.
+* Buzz Aldrin: lunar module pilot, matching Apollo spacesuit with recognizable mission equipment.
+* Michael Collins: command module pilot, matching spacesuit.
+
+Maintain consistent character proportions, suit details, helmets and colors throughout.
+
+00:00–00:05 — THE HOOK
+
+Extreme macro close-up of a handcrafted paper countdown clock.
+
+The numbers rapidly flip.
+
+10… 9… 8…
+
+Cut to a gigantic multilayered paper Saturn V rocket standing on its launchpad.
+
+A deep mechanical rumble builds.
+
+NARRATOR: “Three men. One spacecraft. And a destination no human had ever reached.”
+
+00:05–00:11 — THE LAUNCH
+
+A dramatic low-angle shot of the Saturn V rocket.
+
+Its enormous paper-engine exhaust transforms into layered orange, yellow and white tissue-paper flames.
+
+The rocket slowly rises through a beautifully constructed paper sky.
+
+The launchpad shakes. Paper clouds expand dramatically.
+
+NARRATOR: “July 16, 1969. Apollo 11 began its journey into history.”
+
+00:11–00:18 — THE JOURNEY
+
+Transition into a detailed miniature paper spacecraft interior.
+
+Three astronauts float inside the command module using subtle articulated paper movements.
+
+Earth appears through the tiny spacecraft window as a magnificent layered blue-and-white paper sphere.
+
+The spacecraft travels through a deep black paper universe filled with tiny handcrafted stars.
+
+NARRATOR: “For days, they travelled through space, leaving Earth farther behind.”
+
+00:18–00:25 — THE LANDING
+
+A dramatic reveal of the lunar module Eagle descending toward the grey lunar surface.
+
+Switch to a low-angle exterior shot.
+
+The landing legs extend.
+
+Fine paper dust particles scatter across the miniature moon landscape.
+
+The spacecraft gently touches down.
+
+Silence.
+
+NARRATOR: “July 20. The Eagle had landed.”
+
+00:25–00:33 — THE HISTORIC MOMENT
+
+The lunar module door opens.
+
+Neil Armstrong carefully descends the ladder.
+
+Extreme macro shot of his boot approaching the lunar surface.
+
+His boot makes contact with the moon.
+
+A miniature paper footprint appears in the dust.
+
+The camera slowly pulls back to reveal the astronaut standing alone on the lunar landscape, with Earth visible in the distance.
+
+NARRATOR: “For the first time in history, a human being stood on another world.”
+
+00:33–00:38 — THE WORLD WATCHES
+
+Cut to a miniature 1969 living room.
+
+A family sits around an old television.
+
+The television displays a handcrafted paper recreation of the moonwalk.
+
+Their faces glow with excitement.
+
+Cut back to the lunar surface, where Buzz Aldrin joins Armstrong.
+
+NARRATOR: “Millions watched from Earth. An impossible dream had become reality.”
+
+00:38–00:42 — THE LEGACY
+
+A dramatic overhead shot of the lunar landscape.
+
+Two astronauts stand beside their lunar module.
+
+The camera pulls upward, revealing the enormous contrast between the tiny human figures and the vast moon.
+
+The American flag stands beside the astronauts, historically accurate in appearance.
+
+NARRATOR: “Humanity had finally touched the stars.”
+
+00:42–00:45 — THE ENDING
+
+The camera rapidly pulls away from the moon.
+
+The moon becomes a small sphere suspended in the darkness of space.
+
+Earth appears in the background.
+
+NARRATOR: “And this was only the beginning.”
+
+Cut to black.
+
+VISUAL DIRECTION:
+
+Premium handcrafted paper cut-out animation with authentic physical paper construction.
+
+* Layered cardstock and hand-cut paper characters.
+* Visible paper fibers, imperfect cut edges and handcrafted textures.
+* Three-dimensional layered miniature environments.
+* Articulated paper astronaut limbs and replacement facial elements.
+* Realistic miniature Saturn V rocket construction.
+* Intricately layered lunar surface with craters and mountains.
+* Tissue-paper rocket exhaust and smoke effects.
+* Deep black paper space with individually placed stars.
+* Authentic Apollo spacesuit details.
+* Restrained cinematic color palette: NASA white, metallic grey, lunar charcoal, deep navy and Earth blue.
+* Dramatic directional lighting and physical paper shadows.
+* Sophisticated miniature cinematography.
+* Authentic frame-by-frame stop-motion movement at 12 FPS.
+* Premium historical documentary atmosphere.
+
+CAMERA DIRECTION:
+
+Dynamic cinematic multishot storytelling. Extreme macro countdown details, dramatic low-angle rocket launch, controlled spacecraft tracking shots, miniature interior close-ups, wide lunar establishing shots, extreme macro boot landing, emotional television reaction shots and a final cosmic pullback.
+
+Preserve consistent character designs, spacecraft proportions, paper construction, lighting and spatial continuity.
+
+AUDIO:
+
+Cinematic historical documentary narration, authentic rocket launch-inspired sound design, deep engine rumble, countdown beeps, spacecraft ambience, subtle radio communication, mechanical switches, landing sounds, dramatic orchestral score and carefully placed moments of silence.
+
+Use historically documented Apollo 11 audio only when reproducing actual mission quotations. Otherwise use original narration.
+
+NEGATIVE PROMPT:
+
+3D CGI, claymation, plasticine, glossy computer animation, photorealistic live-action, generic cartoon aesthetic, flat vector graphics, modern spacecraft, inaccurate Apollo spacecraft, inaccurate astronaut equipment, inconsistent character designs, changing spacesuits, distorted spacecraft geometry, floating objects, incorrect lunar environment, fictional historical events, fabricated archival footage, excessive transitions, subtitles, watermarks, unrelated logos.
+
+OUTPUT:
+
+Exactly 45 seconds, 4K, vertical 9:16, premium handcrafted paper cut-out animation, authentic frame-by-frame 12 FPS movement, historically grounded Apollo 11 recreation, cinematic documentary storytelling, spectacular visual progression and emotionally powerful ending.
+```
+
+</details>
+
+**ここがいい:** A complete timed prompt with narration, camera and sound notes; the clip keeps one paper-craft look from launch to landing.
+
+**作者:** [@Diplomeme](https://x.com/Diplomeme) | **元投稿:** [元投稿](https://x.com/Diplomeme/status/2136326339690905781)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/happywan-prompts?id=hw-053&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-053)**
 
 ---
 
