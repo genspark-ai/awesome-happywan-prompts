@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-54-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-56-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-happywan-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-happywan-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 浏览 | 线性列表 | 可筛选的图库 |
 | 运行提示词 | 手动复制粘贴 | 一键打开，提示词已填好 |
 | 修改 / 二创 | - | 改一句话重新生成 |
-| 全部提示词 | 精选 120 条 | 全部 54+ 条 |
+| 全部提示词 | 精选 120 条 | 全部 56+ 条 |
 
 ## HappyWan 是什么？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| 本仓库提示词数 | **54** |
-| 最近更新 | 2026-12-29 00:16 UTC |
+| 本仓库提示词数 | **56** |
+| 最近更新 | 2026-12-29 02:06 UTC |
 
 ## 精选
 
@@ -3365,6 +3365,101 @@ Exactly 45 seconds, 4K, vertical 9:16, premium handcrafted paper cut-out animati
 **作者:** [@Diplomeme](https://x.com/Diplomeme) | **原帖:** [原帖](https://x.com/Diplomeme/status/2136326339690905781)
 
 **[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/happywan-prompts?id=hw-053&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-053)**
+
+---
+
+### No. 55: Four small ways a father protects his family (20s 3D animation)
+
+![anime / 3D animation](https://img.shields.io/badge/-anime%20/%203D%20animation-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-054.mp4"><img src="../../assets/posters/hw-054.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-054.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/happywan-prompts?id=hw-054&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-054)
+
+#### 提示词
+<details><summary>A 20-second VERTICAL 9:16 3D animated short in the look of a warm stylized 3D animated family feature film. A young father quietly protects his wife and baby daughter in four small everyday moments: he shields a coffee-table corner with his palm, swaps to the traffic side of the  ...</summary>
+
+```text
+A 20-second VERTICAL 9:16 3D animated short in the look of a warm stylized 3D animated family feature film. A young father quietly protects his wife and baby daughter in four small everyday moments: he shields a coffee-table corner with his palm, swaps to the traffic side of the sidewalk, carries ALL the grocery bags in one trip, and covers his sleeping wife and daughter with a blanket. It ends on him gently resting his hand on the blanket over them, smiling softly, with the warm lamp-lit living room around them.
+
+MAIN SUBJECTS
+FATHER: man around 30, tanned skin, voluminous messy curly dark brown hair, thick dark eyebrows, warm brown eyes, light stubble, broad shoulders, athletic toned build. Outfit: dark forest-green short-sleeve cable-knit polo with three small buttons, beige slim chino trousers, brown suede penny loafers. No accessories.
+MOTHER: woman around 28, light warm skin with soft freckles across nose and cheeks, bright green eyes, long thick wavy lavender-purple hair tied in a high curly ponytail with a grey hair tie, loose curly strands framing her face. Outfit: fitted cream ribbed-knit crewneck sweater with long sleeves, high-waist medium-blue straight jeans, white canvas high-top sneakers with a thin red stripe on the sole.
+DAUGHTER: baby girl about 1 year old, chubby round cheeks, big round bright green eyes like her mother, faint tiny freckles, soft wavy chestnut-brown hair with a small top-knot ponytail tied with a lilac satin bow. Outfit: cream knitted long-sleeve romper with footies.
+All three share the same stylized 3D animated proportions, soft skin shading and expressive eyes.
+
+LOCATIONS
+1) Cozy living room: light beige fabric sofa, dark walnut wooden coffee table with sharp square corners placed in front of the sofa, its nearest corner directly to the father's RIGHT; a lit candle in a glass jar and a vase of white hydrangeas on the table; fluffy cream rug with wooden and pink toy blocks; tall white-framed window with dark green curtains showing warm golden evening light outside; warm floor lamp.
+2) Narrow city sidewalk along a long red-brick terraced building on the LEFT, a two-lane road with parked cars on the RIGHT, distant rooftops and trees in the background, low golden sun ahead at the end of the street.
+3) Front of a cream-stone two-storey house with stone steps and flower bushes; a dark blue hatchback parked on the paving a few metres from the front door, trunk lid fully open, low golden sun behind the car.
+4) The same living room as scene 1, now at blue dusk.
+
+CAMERA AND LOOK
+High-quality stylized 3D animation, soft subsurface skin, detailed knit and denim textures, realistic cloth physics. Smooth cinematic camera: slow push-ins, gentle tracking, no shaky handheld. Shots last 1.5-4 seconds, cuts only after a movement is finished. One lighting mood for the whole film, a single golden evening: warm golden-hour sunlight, soft long shadows, warm amber tones, gentle lens glow; interiors lit by warm lamps and candlelight. No harsh contrast, no neon colors, no switching to photorealism. The camera and crew never appear in frame.
+
+CONTINUOUS STORY
+
+00:00-04:30 THE TABLE CORNER
+Opens already in motion: medium-wide shot (1.5 s), the father and mother sit on the sofa, he scrolls his phone in his left hand, she rests her chin on her palm, watching. The daughter crawls on the rug toward a pink block lying right under the sharp table corner at his right side. Without looking away from his phone, the father lowers his right hand and cups the table corner with his open palm. Cut to a low shot at table height (3 s), the mother visible softly above in the background: the daughter grabs the block and pushes herself up, and the top of her head softly bumps into his palm instead of the wooden corner — ONE clear contact, her lilac bow squishes slightly. She looks up with big surprised eyes, blinks, then calmly stacks the pink block onto her small tower. His hand stays on the corner. Above them the mother smiles tenderly and tilts her head.
+
+04:30-08:30 THE ROAD SIDE
+One continuous tracking shot from behind as the family walks away from camera down the sidewalk toward the low golden sun, long shadows stretching back toward the camera. The mother walks on the RIGHT, near the road, carrying the daughter on her left hip; the baby peeks over her shoulder. The father walks on the LEFT, near the brick wall. He places his hand lightly on the small of her back, guides her to the wall side and steps around BEHIND her to the road side, no overlap between their bodies. Right after the swap, a white delivery van drives past on the road in the same direction they walk, overtaking them. They keep walking in the new order: mother and baby by the wall, father between them and the traffic.
+
+08:30-13:30 ALL THE BAGS
+Medium shot at the open trunk of the dark blue hatchback (2.5 s), packed with EIGHT canvas tote bags in sage green, mustard and natural beige, carrots, leeks and a baguette sticking out. The mother, holding the daughter on her hip, reaches for a bag. The father steps in, raises an open palm with a warm grin, then points toward the front door. She laughs and walks to the house with the baby, leaving frame. He hooks all EIGHT bags onto his forearms, FOUR on each arm, and straightens up; the bags swing heavily and settle. Wide shot from the front door looking back at the car (2.5 s): he walks straight toward the house and the camera along the paving with all the bags, the golden sun behind him making a soft glow around his curls, a proud relaxed smile, bags swaying with each step, loafers stepping firmly on the stones.
+
+13:30-20:00 THE BLANKET
+The living room at blue dusk, dark blue sky in the window, warm floor lamp and the candle glowing. The mother sleeps on her side on the sofa, hugging the sleeping daughter against her chest. The father walks in holding a folded soft caramel-brown fleece blanket and smiles at them. He unfolds it and flicks it up in one wide wave; the blanket drifts down softly over both of them. He tucks the edges with both hands, then leans over the sofa back and gently kisses the mother's forehead, right beside the daughter's little head with the lilac bow. Final shot (2 s): slight pull-back, he rests his hand on the blanket over the mother's shoulder, smiling softly; on the rug beside the coffee table the small tower of wooden and pink blocks still stands. The shot holds on this calm moment and ends.
+
+SOUND
+Natural sound only, tied to the action: soft rug rustle and wooden blocks clicking, a tiny baby giggle after the head bump; footsteps on stone and a passing van engine whoosh; canvas bags rustling and a playful laugh from the mother; soft blanket swoosh, quiet breathing, faint candle crackle. No music, no narration, no laugh track.
+
+ESSENTIAL CONTINUITY
+Four scenes in this exact order: table corner, road side, all the bags, blanket. The father's palm, not the table, touches the daughter's head. On the sidewalk the brick wall stays on the LEFT and the road on the RIGHT in every shot; after the swap the father stays on the road side. The father carries exactly EIGHT bags, FOUR per arm, nothing falls. The blanket fully covers mother and daughter and stays on them. Father: curly dark brown hair, stubble, dark forest-green short-sleeve cable-knit polo, beige chinos, brown suede penny loafers. Mother: high curly lavender-purple ponytail, freckles, green eyes, cream ribbed-knit sweater, medium-blue jeans, white canvas high-top sneakers. Daughter: about 1 year old, chestnut top-knot with lilac satin bow, green eyes, cream knitted romper. Same warm evening lighting and the same 3D animated style throughout. Preserve their faces, hair, outfits, footwear throughout.
+
+No slow motion, teleportation, duplicated people, extra children, changing outfits, changing hair color, photorealistic style, captions, subtitles, text overlays, watermarks, recording interface.
+```
+
+</details>
+
+**好在哪:** Four everyday scenes keep the same three characters, clothes and evening light, and the full shot-by-shot prompt is in the post.
+
+**作者:** [@TrixiHQ](https://x.com/TrixiHQ) | **原帖:** [原帖](https://x.com/TrixiHQ/status/2137134678020681889)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/happywan-prompts?id=hw-054&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-054)**
+
+---
+
+### No. 56: Samurai duel in the rain (45s, two reference characters)
+
+![cinematic short](https://img.shields.io/badge/-cinematic%20short-blue)
+
+#### 效果
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-055.mp4"><img src="../../assets/posters/hw-055.jpg" width="640"></a>
+
+[下载视频](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-055.mp4) · [在 Genspark 看](https://www.genspark.ai/tools/happywan-prompts?id=hw-055&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-055)
+
+#### 提示词
+<details><summary>Format & Cast: A 45-second photorealistic live-action samurai period action film in 16:9, shot on 35mm anamorphic lens, atmospheric twilight rain in a windswept bamboo forest beside a ruined wooden temple courtyard with drifting mist and wet stone lanterns. Map Image 1 as the Fem ...</summary>
+
+```text
+Format & Cast: A 45-second photorealistic live-action samurai period action film in 16:9, shot on 35mm anamorphic lens, atmospheric twilight rain in a windswept bamboo forest beside a ruined wooden temple courtyard with drifting mist and wet stone lanterns. Map Image 1 as the Female Samurai (wearing her exact samurai attire from Image 1, starting with her katana sheathed in her belt) and Map Image 2 as the Samurai Overlord (wearing his exact armor and red devil mask from Image 2, holding his large katana already drawn). Keep both characters' faces, masks, armor, clothing, and sword lengths completely consistent across every shot.
+00:00–00:10 — The Standoff (Maai): Wide low-angle profile shot across rain-slicked flagstones as the Female Samurai (Image 1) stands calm and centered with her left thumb resting on the guard of her sheathed katana, facing the towering Samurai Overlord (Image 2) in his red devil mask with his heavy katana angled downward at his side; rain falls through drifting mist and swaying bamboo as the camera slowly pushes in. Sound: steady rain on bamboo leaves, distant wind, faint creak of leather armor, tense silence.
+00:10–00:18 — Explosive Iaijutsu Draw & Opening Clash: Hard cut to a tight close-up of Image 1's hand snapping the blade free from the scabbard, whipping instantly into a fast low-angle tracking shot as the Overlord (Image 2) lunges forward with a crushing two-handed overhead cleave; she draws in a silver arc, deflecting the massive blade upward with a shower of bright sparks before pivoting past his guard. Sound: sharp metallic rasp of unsheathing steel, heavy whoosh of the greatsword, ringing steel-on-steel impact, sparks crackling.
+00:18–00:30 — Relentless Pressure & Close-Quarters Blade Work: Dynamic handheld medium shot circling both fighters in the rain as the Samurai Overlord (Image 2) presses forward with sweeping horizontal cuts and heavy thrusts; the Female Samurai (Image 1) stays low and agile, parrying twice, ducking under a whistling high slash that shears through a bamboo stalk behind her, and driving a counter-kick into his armored knee to break his momentum. Sound: rapid clashing steel, bamboo splitting cleanly, wet boots sliding on stone, heavy grunts behind the devil mask.
+00:30–00:38 — Blade Lock (Tsubazeriai) & Disarming Shift: Tight two-shot close-up as their blades lock hilt-to-hilt in the rain, sparks and water droplets flying between Image 1's fierce, focused eyes and Image 2's glowing red devil mask; she drops her weight, twists the angle of her blade to slide his heavy katana off-line into the mud, and steps inside his reach. Sound: grinding metal-on-metal screech, water spraying, sharp exhale, heavy blade thudding into wet earth.
+00:38–00:45 — Decisive Final Strike & Aftermath: Wide side-angle cinematic shot in subtle slow motion as she spins into a clean, lightning-fast horizontal slash across his chestplate and comes to a stop in a low guard behind him; the Samurai Overlord (Image 2) freezes, his large katana slipping from his grip onto the stones before he drops to one knee, while she flicks rain from her blade and slides it smoothly back into her scabbard. Sound: single razor-sharp slash through air, heavy armor thudding onto stone, crisp metallic click of the katana locking back into the scabbard, steady rain.
+Rules: Use hard cuts only between shots, no morphing or dissolves. Keep Image 1 and Image 2 completely consistent in appearance, attire, mask, and weapon scale across all beats. No subtitles, no captions, no on-screen text, no logos, no watermarks.
+```
+
+</details>
+
+**好在哪:** A 45-second fight with readable choreography from one timed prompt and two character images; the author made one small cut and added music.
+
+**作者:** [@TheRogueA1](https://x.com/TheRogueA1) | **原帖:** [原帖](https://x.com/TheRogueA1/status/2136687154315039033)
+
+**[在 Genspark 用这条提示词 →](https://www.genspark.ai/tools/happywan-prompts?id=hw-055&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-055)**
 
 ---
 
