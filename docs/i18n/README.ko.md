@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-56-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-58-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-happywan-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-happywan-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 둘러보기 | 목록 | 필터가 있는 갤러리 |
 | 프롬프트 실행 | 복사해서 붙여넣기 | 클릭 한 번, 자동 입력 |
 | 수정·리믹스 | - | 한 줄만 바꿔 다시 생성 |
-| 전체 프롬프트 | 상위 120개 | 전체 56+개 |
+| 전체 프롬프트 | 상위 120개 | 전체 58+개 |
 
 ## HappyWan란?
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| 이 저장소의 프롬프트 수 | **56** |
-| 마지막 업데이트 | 2026-12-29 02:06 UTC |
+| 이 저장소의 프롬프트 수 | **58** |
+| 마지막 업데이트 | 2026-12-29 02:21 UTC |
 
 ## 추천
 
@@ -3460,6 +3460,138 @@ Rules: Use hard cuts only between shots, no morphing or dissolves. Keep Image 1 
 **작성자:** [@TheRogueA1](https://x.com/TheRogueA1) | **원본 게시물:** [원본 게시물](https://x.com/TheRogueA1/status/2136687154315039033)
 
 **[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/happywan-prompts?id=hw-055&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-055)**
+
+---
+
+### No. 57: Home for Christmas: an airport janitor flies home (45s fictional airline ad)
+
+![product ad](https://img.shields.io/badge/-product%20ad-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-056.mp4"><img src="../../assets/posters/hw-056.jpg" width="640"></a>
+
+[영상 다운로드](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-056.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/happywan-prompts?id=hw-056&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-056)
+
+#### 프롬프트
+<details><summary>A 45-second live-action Christmas brand commercial in strictly EIGHT shots joined only by HARD CUTS at 5.0, 10.0, 17.0, 21.0, 28.0, 32.0 and 40.0 s. A janitor in a New York airport saves for a ticket home to Venezuela and comes up short (shots 1 to 4); the next morning he finds a ...</summary>
+
+```text
+A 45-second live-action Christmas brand commercial in strictly EIGHT shots joined only by HARD CUTS at 5.0, 10.0, 17.0, 21.0, 28.0, 32.0 and 40.0 s. A janitor in a New York airport saves for a ticket home to Venezuela and comes up short (shots 1 to 4); the next morning he finds a newspaper with a Christmas fare cut (5 and 6); he flies home in new clothes with small gifts for his children, and the airline's logo and slogan appear in the sunrise sky (7 and 8). Photoreal cinema footage in full colour, real time speed, the picture fills the frame edge to edge.
+
+REFERENCES
+<<<image_1>>> = THE MAN, his character sheet: his face, head, hair, moustache and skin tone, matched 100%.
+<<<image_2>>> = HIS HANDS, both hands, backs and palms: the cracked skin, thick knuckles and old scars, matched 100%.
+<<<image_3>>> = THE WORK UNIFORM, front and back, body only: dark blue short-sleeved janitor shirt, dark blue trousers, old black shoes.
+<<<image_4>>> = THE TRAVEL CLOTHES, front and back, body only: clean white shirt under a dark green knitted sweater, dark trousers.
+<<<image_5>>> = THE HALL of shots 1, 2, 4, 5 and 6: a large modern airport hall, shiny grey floor, tall glass windows, a tall Christmas tree with warm gold lights, green garlands with red bows, rows of grey seats.
+<<<image_6>>> = THE LOCKER ROOM of shot 3: grey metal lockers, one wooden bench, one white ceiling light.
+<<<image_7>>> = THE CABIN of shots 7 and 8: a window seat in a plane, grey seat, oval window.
+<<<image_8>>> = THE CHILDREN'S PHOTO, the finished prop: a small printed photo of a smiling boy of 8 and a smiling girl of 6.
+<<<image_9>>> = THE TIN, the finished prop: a small old metal tin, open, a few folded dollar bills inside.
+<<<image_10>>> = THE NEWSPAPER, the finished prop, an open page seen from above: one big photo of a white plane with a gold star on its tail above a family hugging, and the headline in its place, letter for letter: Velmora Air cuts Christmas fares. Under it, smaller: So every family can be together.
+<<<image_11>>> = THE GIFTS: two small boxes in shiny red paper with gold ribbon, and one small brown teddy bear.
+<<<image_12>>> = THE AIRCRAFT: a plain white plane with one gold star on its tail fin.
+@logo = THE LOGO of Velmora Air: its outline and every inner shape kept exactly, shown in white.
+Every place, sheet, costume and prop is matched 100%: architecture, colours, materials, light; face, hair, every garment. Poses and plain backgrounds of sheets and props are left behind.
+
+THE MAN: the man of <<<image_1>>> in every shot, feature for feature. A Venezuelan man of 55, thin, brown skin, short grey hair, a thick grey moustache, tired kind brown eyes, deep lines on his forehead and beside his eyes. Real skin: visible pores, an uneven tone, a little shine of sweat at night.
+
+HIS HANDS: the heart of the film, the hands of <<<image_2>>> in every shot. Rough and dry, cracked skin over thick knuckles, short nails, small old scars. In shot 7 they are clean and they are the same hands, with the same cracks and scars.
+
+THE CHILDREN: seen only inside the photo of <<<image_8>>> .
+
+ACTING: played like a quiet drama, real and small. He is tired and proud; he asks nobody for anything. Each thought changes his eyes first, then his mouth. Shots 1 to 4: head a little down, shoulders heavy, lips closed. Shot 6: the joy stays inside him, his eyes fill, one tear at most. Shots 7 and 8: calm, at peace, a small smile that stays. He is silent in the whole film.
+
+WORLD AND LIGHT: everything is real and photographic. Night in shots 1 to 4: cool blue ceiling light, warm gold light from the Christmas tree, snow falling outside the windows, the wet floor shining. The locker room is plain and cold under one white light. Morning in shots 5 and 6: bright clean daylight through the windows, the snow has stopped. Shots 7 and 8: warm gold sunlight through the plane window, then an orange and pink sunrise. All signs, screens and other aircraft in the airport are blurred shapes of light.
+
+CAMERA: a large-format cinema camera. Wide shots are deep and clear; close shots have a very shallow depth of field with round gold bokeh. Smooth stabilised moves, a steady horizon, one move per shot.
+
+SHOT 1, 0.0 to 5.0 s. Night. A wide view of the hall of <<<image_5>>> from a little above head height: the Christmas tree at frame right, the tall windows with falling snow at the back. About thirty travellers, out of focus, cross the hall in pairs and families; at frame left a family of four hug each other. THE MAN, in the work uniform, small in the middle of the frame, pushes a wet flat mop across the floor from frame left toward frame right in long even strokes, one stroke a second, his head a little down. The wet floor behind him shines gold from the tree. At 3.2 s a child runs past behind him to the hugging family; at 3.5 s he lifts his head and his eyes follow the child; at 4.1 s he looks back down and mops on. Camera: a steady creeping push toward him, one step forward over the whole shot.
+
+SHOT 2, 5.0 to 10.0 s. The same moment, the same place. An extreme close-up of his two hands on the wooden mop handle, the right hand high, the left hand low; the hands fill the frame, the dark blue sleeve at the top edge. 5.0-7.0 s: the hands push the handle forward and pull it back two times; the knuckles tighten on each push. At 7.2 s the hands stop. 7.4-8.4 s: the right hand lets go, opens wide and bends its stiff fingers once; for a moment we see the cracked palm. At 8.6 s it takes the handle again; from 9.0 s the pushing goes on. Behind the hands the gold tree lights are round blurred circles. Camera: a long lens, locked off, completely still.
+
+SHOT 3, 10.0 to 17.0 s. The same night, after work. The locker room of <<<image_6>>> , a medium shot from his left side. THE MAN sits on the bench at frame left, facing frame right, still in the work uniform. At frame right his grey locker stands open; on the inside of its door, facing us, the photo of <<<image_8>>> is taped at eye level, and under it a small flag sticker with three stripes, yellow, blue and red. The open tin of <<<image_9>>> rests on his knees. 10.0-11.5 s: he looks down into the tin; his right thumb runs along the edge of the folded bills two times, counting. 11.8-12.6 s: his eyes lift from the tin to the photo. 12.6-14.0 s: he holds on the photo; a small sad smile comes and goes; his jaw tightens. At 14.2 s his shoulders sink and his chest falls. 14.8-15.6 s: his right hand closes the lid of the tin. 15.8-17.0 s: both hands lie flat on the closed tin; his eyes stay on the photo. Camera: a creeping push from a medium shot to a medium close shot, the man, the tin and the photo in frame the whole time.
+
+SHOT 4, 17.0 to 21.0 s. The same night, the hall, now almost empty. THE MAN stands still at a tall window, at frame left, seen from behind and from his right side, from the knees up, in the work uniform. He holds the closed tin against his chest with both hands. Through the glass at frame right: falling snow, small runway lights, and THE AIRCRAFT of <<<image_12>>> rolling from left to right. At 18.4 s it lifts off the runway; by 20.2 s it has climbed out of the top right corner of the frame. His head follows it, turning on the neck only. At 20.3 s his head lowers to the tin. The glass shows only the night outside. Camera: locked off, completely still.
+
+SHOT 5, 21.0 to 28.0 s. The next morning, the same hall in bright daylight. A medium shot from the front: a row of grey seats across the frame, his cleaning cart with its bin at frame right. THE MAN, in the same work uniform, wipes the back of a seat with a yellow cloth, working toward frame right. At 22.6 s he sees a folded newspaper on the next seat. 22.8-23.6 s: he drops the cloth on the seat, picks up the newspaper with his left hand and holds it out over the bin of the cart. At 23.9 s his arm stops in the air: his eyes have caught the page. 24.2-25.0 s: he pulls the newspaper back and opens it with both hands. 25.0-26.2 s: the camera moves in one smooth arc round his right side and looks over his right shoulder at the open page: THE NEWSPAPER of <<<image_10>>> , flat to the lens, its photo and headline sharp, steady and identical to the reference. 26.2-28.0 s: his worn thumbs hold the two edges of the page; the paper trembles a little; at 27.2 s his right thumb moves under the headline from left to right. Camera: a steady hold, the one smooth arc, a steady hold.
+
+SHOT 6, 28.0 to 32.0 s. The same moment, from the newspaper's side: a close-up of his face from the front, the camera at chest height looking a little up, the top edge of the newspaper out of focus at the bottom of the frame. 28.0-29.0 s: his eyes travel from left to right two times, reading. At 29.2 s his eyes stop and open wider. 29.5-30.0 s: they go back to the start of the line and read it once more, to be sure. At 30.0 s his lips part and his eyes fill and shine. 30.4-31.0 s: a smile grows under his moustache, starting at the corners of his eyes. 31.0-31.8 s: he presses the newspaper flat against his chest with both hands and lifts his eyes to the light from the windows; at 31.5 s one tear runs down his left cheek. Behind him the Christmas tree is a blur of gold. Camera: a long lens, a creeping push toward his eyes.
+
+SHOT 7, 32.0 to 40.0 s. Day, the cabin of <<<image_7>>> . THE MAN sits in the window seat, the window at frame left, in the travel clothes of <<<image_4>>> , his hair combed neatly, his seat belt closed. On his lap lie THE GIFTS of <<<image_11>>> . The shot opens as a medium shot of him. 32.0-33.5 s: he looks down at the gifts with a small smile. 33.6-34.4 s: his right hand sets the teddy bear upright between the two red boxes. 34.5-36.5 s: the camera tilts down and pushes in, in one smooth move, from his face to his hands, and ends as a close-up of both hands resting on the gifts. 36.5-40.0 s: the close-up holds: the same rough, cracked hands of shot 2 against the shiny red paper and the gold ribbon. 37.2-38.2 s: his right thumb moves once along the gold ribbon, from left to right. At 38.6 s both hands close around the gifts and hold them a little tighter. Warm sunlight from the window lies across the hands. Camera: a steady hold, the one tilt and push, a steady hold.
+
+SHOT 8, 40.0 to 45.0 s. The same seat, the same clothes, the same gifts on his lap. A medium close shot from the seat beside him: his head at frame right, the oval window at frame left. 40.0-41.0 s: he turns his head to the window. At 41.2 s orange and pink sunrise light falls on his face. At 41.6 s he closes his eyes; the small smile stays. 42.0-43.5 s: the camera glides forward past his cheek until the window fills the frame: an orange and pink sunrise, a deck of white clouds in the bottom third, the white wing tip with its gold star at the lower right. Final frame, held from 43.5 to 45.0 s: open sunrise sky in the upper two thirds of the frame; in it, centred, THE LOGO of @logo in clean white, a quarter of the frame high, and just under it one small line of white letters: Home for Christmas. Camera: one glide forward that keeps creeping to the end.
+
+AUDIO: the track contains exactly this and only this. Shot 1: the hum of a big airport hall, Christmas music far away, a wet mop on a hard floor. Shot 2: only the mop and the creak of the wooden handle. Shot 3: a quiet room, the hum of a ceiling light, at 14.2 s one low piano note, at 15.4 s the click of a tin lid. Shot 4: a jet engine rising at 18.4 s and fading by 20.5 s, then quiet. Shot 5: a calm morning hall, a cloth on plastic, paper opening at 24.2 s; from 24.0 s a simple warm piano melody begins. Shot 6: the piano grows at 30.4 s; paper pressed against cloth at 31.0 s. Shots 7 and 8: a low cabin hum; soft strings join the piano at 32.0 s; the music ends on one held piano note at 44.0 s. Nobody speaks. The only music is the piano and the strings.
+
+LOCKS: exactly eight shots, cut only at the times given. THE MAN is the same man in every shot: the same face, moustache and hands. The work uniform belongs to shots 1 to 6, the travel clothes to shots 7 and 8. The hands in shot 7 are the hands of shot 2, clean, with the same cracks and scars. The children appear only inside the taped photo. The only aircraft seen clearly is the white plane with the gold star. The only readable words in the film are the newspaper headline with its small second line, the lettering inside the logo and the line Home for Christmas. All other print, signs and screens stay blurred shapes. Every shot plays at real time speed. The man's lips stay closed, apart from the small parting at 30.0 s.
+```
+
+</details>
+
+**좋은 점:** Eight timed shots tell a full story with one consistent man, twelve reference images and a readable newspaper headline; the airline is invented.
+
+**작성자:** [@Diplomeme](https://x.com/Diplomeme) | **원본 게시물:** [원본 게시물](https://x.com/Diplomeme/status/2136442632247411091)
+
+**[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/happywan-prompts?id=hw-056&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-056)**
+
+---
+
+### No. 58: Get ready with me on a windy sand dune (45s Christmas comedy)
+
+![UGC ad](https://img.shields.io/badge/-UGC%20ad-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-057.mp4"><img src="../../assets/posters/hw-057.jpg" width="640"></a>
+
+[영상 다운로드](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-057.mp4) · [Genspark에서 보기](https://www.genspark.ai/tools/happywan-prompts?id=hw-057&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-057)
+
+#### 프롬프트
+<details><summary>A comedy "get ready with me" video with a Christmas twist. A creator does her Christmas dinner makeup on a sand dune in heavy wind, filming herself on her phone. Personal and unscripted in feel, premium in light and detail. No on-screen text or captions.
+
+CREATOR (identical in ev ...</summary>
+
+```text
+A comedy "get ready with me" video with a Christmas twist. A creator does her Christmas dinner makeup on a sand dune in heavy wind, filming herself on her phone. Personal and unscripted in feel, premium in light and detail. No on-screen text or captions.
+
+CREATOR (identical in every shot, matched to the attached character sheet): one woman in her late twenties with a dramatic hourglass figure: full bust, small cinched waist, wide round hips and thick shapely thighs. Fair warm skin with real texture, large light blue eyes, full lips, strong brows, very long glossy jet-black hair. Bare face at the start. Confident, deadpan, completely unbothered by the weather.
+
+OUTFIT (identical in every shot, fitted but covered): chocolate-brown ribbed knit bodycon dress with long sleeves, a high square neckline and a hem just below the knee. Rust silk scarf tied as a headband, gold hoop earrings, three gold rings, tan suede ankle boots. For Christmas she adds a red Santa hat with white trim.
+
+PRODUCT LOCK (the invented brand SIROCCO, matched to the attached line-up, identical in every shot): matte terracotta packaging with brushed gold caps and the name SIROCCO in cream capital letters running up each item. Five products: a skin tint squeeze tube, a cream blush stick, a slim brow gel, a lip oil in a clear tube of amber oil, and a setting spray bottle with a gold pump top. They arrive as a Christmas gift: a terracotta box wrapped in red paper with a gold ribbon.
+
+CHRISTMAS SET: a small real Christmas tree staked into the dune crest, hung with red baubles, gold tinsel and warm fairy lights, beside a folding camp table and a round standing mirror.
+
+LOOK: shot on a phone, vertical. Late-afternoon desert sun, low and golden, long shadows across rippled dunes, a pale haze of blowing sand at the horizon. Handheld sway, natural phone-lens depth, focus slipping and catching on close-ups, framing sometimes too tight, true-to-life color with no filter. Wind in every shot: hair, tinsel and the Santa hat's tail whipping sideways, fine sand streaming off the dune crests.
+
+SOUND: opens on a gentle music-box carol, which the wind cuts off. Then wind buffeting the phone microphone, sand hissing, baubles clinking. Her voice is close and natural, raised a little over the wind. A playful beat with sleigh bells enters at shot 3.
+
+SHOT 1 (0:00-0:05) HOOK, THE CHRISTMAS CARD. Tight on the Christmas tree: red baubles, gold tinsel, warm fairy lights glowing, soft and cosy like a living room. A gust hits. The tinsel streams out sideways, a bauble flies off the branch, sand sprays across the lens. The phone swings round to her face, one hand holding the Santa hat on. She says: "Merry Christmas. Get ready with me. Out here."
+
+SHOT 2 (0:05-0:10) FULL LENGTH. Phone propped on a case in the sand. She steps back until her whole figure is in frame on the dune crest, the tree leaning in the wind beside the camp table, sand blowing past like snow. She spreads her arms at it and says: "They said white Christmas. Close enough." Static camera.
+
+SHOT 3 (0:10-0:15) THE GIFT. Selfie angle. She tears the red paper off the gift box and the wind rips it out of her hands; it sails away over the dune. She opens the box, takes out the skin tint and pushes it right up to the lens. The focus slips, then catches on the name SIROCCO. She dots it under her eyes and across her cheeks. The beat begins.
+
+SHOT 4 (0:15-0:20) THE WIND WINS. She blends with her fingertips. A gust throws her hair across her face and takes the Santa hat clean off her head and out of frame. She stops, eyes shut, and says: "It's fine. It's festive."
+
+SHOT 5 (0:20-0:25) BLUSH STICK. She holds the blush stick up to the lens for a beat, then sweeps it along one cheekbone. Behind her a red bauble bounces away down the dune. She watches it go, turns back and says: "Rudolph cheeks. On purpose."
+
+SHOT 6 (0:25-0:30) BROWS. Close on her face, chin lifted, one eye squinting against the sand as she brushes the gel through one brow. Behind her the tree tips over and lies flat. She does not look. She says: "The brows don't move. The tree does."
+
+SHOT 7 (0:30-0:35) LIP OIL. Extreme close-up of her mouth and cheek as she glides the lip oil on, lips glossy in the sun. A strand of gold tinsel blows in and catches in her hair. She glances at the lens and says: "Accessorised."
+
+SHOT 8 (0:35-0:40) SETTING SPRAY. Phone propped on the camp table, waist-up. She raises the setting spray and presses it. The mist blows sideways out of frame and misses her completely. She stares at the camera, deadpan. She turns her back to the wind and sprays again.
+
+SHOT 9 (0:40-0:45) THE TWIST. Selfie angle, makeup finished and glowing, tinsel in her hair. She says: "Done. My ride's here." She turns the phone around: a red sleigh sits on the dune behind her, pulled by two camels wearing reindeer antlers, the driver in a Santa suit and ski goggles tapping his watch. One camel is wearing her lost Santa hat.
+```
+
+</details>
+
+**좋은 점:** A nine-shot comedy with lines, sound and props written out shot by shot for an invented makeup brand.
+
+**작성자:** [@Diplomeme](https://x.com/Diplomeme) | **원본 게시물:** [원본 게시물](https://x.com/Diplomeme/status/2135962531634307142)
+
+**[Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/tools/happywan-prompts?id=hw-057&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-057)**
 
 ---
 
