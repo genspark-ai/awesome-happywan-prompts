@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-58-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-59-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-happywan-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-happywan-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 閲覧 | リスト | 絞り込みできるギャラリー |
 | プロンプトを実行 | コピー＆ペースト | ワンクリック、入力済み |
 | 編集・アレンジ | - | 一行変えて再生成 |
-| プロンプト数 | 上位 120 件 | 全 58+ 件 |
+| プロンプト数 | 上位 120 件 | 全 59+ 件 |
 
 ## HappyWan とは？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| このリポジトリのプロンプト数 | **58** |
-| 最終更新 | 2026-12-30 00:14 UTC |
+| このリポジトリのプロンプト数 | **59** |
+| 最終更新 | 2026-12-30 03:51 UTC |
 
 ## 注目
 
@@ -3592,6 +3592,106 @@ SHOT 9 (0:40-0:45) THE TWIST. Selfie angle, makeup finished and glowing, tinsel 
 **作者:** [@Diplomeme](https://x.com/Diplomeme) | **元投稿:** [元投稿](https://x.com/Diplomeme/status/2135962531634307142)
 
 **[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/happywan-prompts?id=hw-057&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-057)**
+
+---
+
+### No. 59: He wanted a son, then became the best girl dad (40s 3D animation)
+
+![anime / 3D animation](https://img.shields.io/badge/-anime%20/%203D%20animation-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-058.mp4"><img src="../../assets/posters/hw-058.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-058.mp4) · [Genspark で見る](https://www.genspark.ai/tools/happywan-prompts?id=hw-058&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-058)
+
+#### プロンプト
+<details><summary>A heartwarming 40-second VERTICAL 9:16 3D animated short in a Pixar-like feature-film style, with NO dialogue and no spoken words. A sporty young father expects a son, finds out at a gender reveal that it's a girl, quietly puts away his football dreams, and becomes a devoted "gir ...</summary>
+
+```text
+A heartwarming 40-second VERTICAL 9:16 3D animated short in a Pixar-like feature-film style, with NO dialogue and no spoken words. A sporty young father expects a son, finds out at a gender reveal that it's a girl, quietly puts away his football dreams, and becomes a devoted "girl dad". The film ends on a close-up of his wallet as he tucks a single pink confetti piece from the gender reveal behind his daughter's photo and closes it.
+
+MAIN SUBJECT
+THE FATHER: man around 30, olive skin, dark brown curly tousled hair, thick dark eyebrows, warm brown eyes, light stubble beard, athletic toned build, gentle crooked smile. He always wears a charcoal-grey ribbed henley with long sleeves pushed slightly up and three buttons at the collar, dark-wash slim jeans, clean white low-top sneakers, and a black leather-strap wristwatch with a dark round face on his LEFT wrist.
+THE MOTHER: woman around 28, light warm skin with soft freckles across her nose and cheeks, bright green eyes, long wavy lavender-purple hair in a high ponytail tied with a grey hair tie, loose strands framing her face. She wears a flowy knee-length pale-yellow sundress with a white daisy print, smocked bodice and thin straps tied in small bows, plus tan strappy flat sandals. She is visibly pregnant ONLY at the gender reveal (00:00-00:06); in all later scenes she is NOT pregnant.
+THE DAUGHTER: newborn with a small tuft of dark brown hair in a soft lilac swaddle blanket; later a 3-year-old girl with dark brown curly hair in two small pigtails tied with lavender hair ties, bright green eyes, freckles like her mother, chubby cheeks, in a lilac cotton dress with a white round collar, white socks and small white shoes.
+
+LOCATIONS
+1. Backyard at dusk: lawn, warm string lights overhead, pink and blue balloons, cake table on the left, house and trees behind.
+2. Garage: a wooden shelf against a dark wall, lit by ONE bare ceiling bulb.
+3. Hospital room: bed, white walls, soft daylight from a window.
+4. Living room at night: brown sofa, warm floor lamp, wooden stairs behind the sofa, and a stone fireplace with a wooden coffee table on the opposite wall.
+5. Local gym: dumbbell racks, rubber floor, bright overhead lights.
+6. Nursery: pink walls with flower wallpaper, white crib, pink table lamp.
+Every scene has a clear foreground (characters), middle ground (furniture, props) and background (walls, windows, lights), plus one gentle moving detail: floating confetti, a curtain moving in a light breeze, a swaying lamp shade.
+
+CAMERA AND LOOK
+3D animated feature film look, soft cinematic shallow depth of field, slow gentle push-ins, mostly static framing, clean hard cuts every 2-5 seconds, cutting only after an action is finished. Close-ups for emotional beats, macro shots for small details. Warm soft lighting with ONE consistent source per scene (dusk sky plus string lights, a bare garage bulb, hospital window daylight, a warm floor lamp at night, gym overhead lights, the pink nursery lamp). Soft shadows, natural skin tones, subtle film grain, muted contrast. No glossy beauty lighting, no artificial rim light, no heavy color grading. The camera and operator never appear in frame.
+
+CONTINUOUS STORY
+
+00:00-00:03 GENDER REVEAL
+Backyard at dusk. The first frame is already in motion: the pregnant mother in the yellow daisy dress holds a giant BLACK balloon while the father pokes it with a pin in his right hand. It bursts and a cloud of PINK confetti explodes over them. She throws her hands up in joy; he laughs and points at her.
+
+00:03-00:06 THE CONFETTI
+Close-up of the father, big grin, palm open catching falling pink confetti. His smile slowly softens into a quiet, slightly uncertain look as he stares at ONE pink confetti piece resting in his palm.
+
+00:06-00:09 PUTTING AWAY THE DREAM
+Garage under the bare bulb. A wooden shelf holds a mini goal net and a folded tiny football jersey with the number 10. The father holds a black-and-white football, looks at it for a beat, places it on the shelf next to the jersey, and turns away.
+
+00:09-00:12 HOSPITAL
+Hospital room, soft window daylight. The father carefully holds the newborn in the lilac swaddle, looking down with nervous awe. In the soft-focus background the tired, happy mother lies in the bed with a white blanket pulled up to her shoulders; only her face, freckles and lavender high ponytail are visible.
+
+00:12-00:14 THE GRIP
+Macro shot: the baby's tiny hand wraps around his index finger. ONE clear contact.
+
+00:14-00:16 HE FALLS IN LOVE
+Extreme close-up of the father's face: eyebrows rise, eyes glisten with tears, a trembling soft smile.
+
+00:16-00:19 NEW DAD SKILLS
+Living room at night, floor lamp light. With intense concentration and a small "o" mouth, the father squeezes ONE drop of milk from a pink baby bottle onto the INNER side of his left wrist. On the outer side of the same wrist a lavender scrunchie now sits next to the black leather watch.
+
+00:19-00:22 EXHAUSTED
+Same living room at night, brown sofa, floor lamp, stairs behind. The father sleeps on the sofa with his mouth open while the baby sleeps on his chest, his big hand resting on her back.
+
+00:22-00:25 NAIL SALON
+Time jump. Same living room, at the wooden coffee table by the stone fireplace. The 3-year-old daughter carefully paints her father's fingernails bright pink, tongue poking out in focus, a small pink polish bottle on the table. He watches her with a tender smile.
+
+00:25-00:28 PROUD AT THE GYM
+Local gym. The father proudly holds up both hands with PINK nails to two buddies in workout tank tops. One stares blankly, the other's jaw drops in silent shock. The father beams with zero embarrassment.
+
+00:28-00:32 TEA PARTY
+Pink nursery. The father sits on a tiny chair at a small white table wearing a pink plastic tiara on his curly hair and a purple bead necklace. With eyes closed and his pinky raised he sips from a toy teacup like a gentleman. The daughter giggles and claps. In the doorway behind them the mother, not pregnant, in the yellow daisy dress, covers her laughing mouth.
+
+00:32-00:35 SAFE PLACE
+The same night living room, sofa and floor lamp as at 00:19. Now the 3-year-old sleeps curled on her father's chest in his arms. He looks down at her with a calm, deeply happy smile. Almost still frame, slow push-in.
+
+00:35-00:40 FINAL: THE WALLET
+Macro close-up against his grey henley: his fingers open a brown leather wallet holding a photo of the smiling daughter in her lilac dress on green grass. He gently tucks the same single PINK confetti piece from the gender reveal behind the photo, then closes the wallet. Cut to black.
+
+SOUND
+Natural sound only, tied to events: crickets and soft background party murmur, a loud balloon POP and the mother's delighted gasp, confetti rustle; a quiet garage echo as the ball touches the shelf; soft hospital monitor beeps and a tiny newborn coo; a milk drip; gentle snoring and baby breathing; the soft brush of nail polish; the buddies' stunned exhale; the toddler's giggle and the clink of the teacup; quiet night ambience; leather creak and the wallet snapping shut. No music, no narration, no spoken words, no laugh track.
+
+ESSENTIAL CONTINUITY
+- Scenes play in this exact order, each one ONCE.
+- The father looks identical in every scene: dark brown curly hair, stubble, charcoal-grey henley, dark jeans, white sneakers, black leather watch on the LEFT wrist.
+- The lavender scrunchie appears on his left wrist from 00:16 onward.
+- The mother always has the lavender high ponytail, freckles and green eyes; she wears the yellow daisy dress whenever her body is visible; she is pregnant ONLY at 00:00-00:06.
+- The newborn has only a small tuft of dark hair; after the time jump the daughter always has dark brown curly pigtails, green eyes, freckles and the lilac dress.
+- The pink confetti piece from 00:03 is the same one tucked into the wallet at the end.
+- The sofa scenes at 00:19 and 00:32 use the same living room, sofa and lamp lighting.
+- Hands have five fingers with correct anatomy; objects never pass through bodies.
+Preserve their faces, hair, outfits and footwear throughout.
+
+No slow motion, teleportation, duplicated people, changing outfits, extra children, extra fingers, photorealistic live-action style, captions, subtitles, text overlays, watermarks, recording interface.
+```
+
+</details>
+
+**ここがいい:** A wordless 40-second story that keeps the father, mother and daughter consistent, with one pink confetti piece tying the first and last shots together.
+
+**作者:** [@TrixiHQ](https://x.com/TrixiHQ) | **元投稿:** [元投稿](https://x.com/TrixiHQ/status/2136759466427121723)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/happywan-prompts?id=hw-058&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-058)**
 
 ---
 
