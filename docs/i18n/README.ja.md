@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-59-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-61-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-happywan-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-happywan-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 閲覧 | リスト | 絞り込みできるギャラリー |
 | プロンプトを実行 | コピー＆ペースト | ワンクリック、入力済み |
 | 編集・アレンジ | - | 一行変えて再生成 |
-| プロンプト数 | 上位 120 件 | 全 59+ 件 |
+| プロンプト数 | 上位 120 件 | 全 61+ 件 |
 
 ## HappyWan とは？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| このリポジトリのプロンプト数 | **59** |
-| 最終更新 | 2026-12-31 00:14 UTC |
+| このリポジトリのプロンプト数 | **61** |
+| 最終更新 | 2026-12-31 02:05 UTC |
 
 ## 注目
 
@@ -3692,6 +3692,191 @@ No slow motion, teleportation, duplicated people, changing outfits, extra childr
 **作者:** [@TrixiHQ](https://x.com/TrixiHQ) | **元投稿:** [元投稿](https://x.com/TrixiHQ/status/2136759466427121723)
 
 **[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/happywan-prompts?id=hw-058&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-058)**
+
+---
+
+### No. 60: Don't touch the nails: a forest queen fights off monsters (45s, eight references)
+
+![multi-shot story](https://img.shields.io/badge/-multi--shot%20story-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-059.mp4"><img src="../../assets/posters/hw-059.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-059.mp4) · [Genspark で見る](https://www.genspark.ai/tools/happywan-prompts?id=hw-059&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-059)
+
+#### プロンプト
+<details><summary>STRICT RULE: Absolutely no music, only diegetic sounds.
+Realism cinematic, an early-1980s practical-effects fantasy film, real skin with pores, the creatures as practical puppets and rubber suits, people and set lit only by this place's named sources: low golden evening sunlight  ...</summary>
+
+```text
+STRICT RULE: Absolutely no music, only diegetic sounds.
+Realism cinematic, an early-1980s practical-effects fantasy film, real skin with pores, the creatures as practical puppets and rubber suits, people and set lit only by this place's named sources: low golden evening sunlight slanting through gaps in the canopy from the upper left onto the mossy clearing, the forest edges in deep cool green-blue shadow, small amber pools from the lanterns beside the throne; rich saturated emerald and amber grade; soft drifting fog and floating golden fireflies.
+Framed on the rule of thirds, with a light anamorphic lens character: softly oval out-of-focus highlights in the background, and a fine 35mm film grain.
+Image reference 1 (location Forest camp): the Forest camp 100% as in the reference; the clearing continues past the picture's edges into a wider forest of tall dark trunks and fog on every side.
+Image reference 2 (character Vexara): Vexara, face, hair, body and clothes 100% as in the reference.
+Image reference 3 (prop Vexara's hands): Vexara's hands, cuffs, rings and nails 100% as in the reference.
+Image reference 4 (character Nibbles): Nibbles, face, body and clothes 100% as in the reference.
+Image reference 5 (character the slime troll): the slime troll, face, body and clothes 100% as in the reference.
+Image reference 6 (character the ogre): the ogre, face, body and clothes 100% as in the reference.
+Image reference 7 (character boar-man): each of the three boar-men, face, body and clothes 100% as in the reference.
+Image reference 8 (character imp): each of the two imps, face, body and wings 100% as in the reference.
+Continuity: Vexara is clean and unchanged from the reference until S16; from S16 to the end the tip of her right index nail is chipped, a small bare pale nick in the crimson lacquer. The ogre is unchanged until S19; from S19 to the end he has a big round lump on his forehead. Everyone else is clean and unchanged from the reference.
+In frame only: Vexara, Nibbles, the ogre, the slime troll, three identical boar-men and two identical imps. The open moss clearing in the middle; the great tree far centre, the throne far centre just right, the stump table far left of centre; giant carnivorous plants at the left and right edges; fog between tree trunks beyond. Vexara on the throne at the start; the ogre, arriving from the fog at screen left in S3, two steps from her, twice her height, gripping a huge stone club the size of a barrel; Nibbles far left at the stump table, knee-high to her, holding a tiny nail-lacquer brush in every shot; the boar-men and imps arrive from the right; the troll, a head taller than her, arrives from screen right in S15. Vexara keeps both hands raised at chin height or higher in every shot until S17. Eyelines never at the camera.
+Opening: Vexara seated on the throne, legs crossed, both hands raised at chin height, fingers spread; the ogre creeping in from off left; Nibbles crouched by the stump; no one else yet in the clearing.
+Vexara speaks aloud 5 times between 2.1s and 42.6s and never again; silent before 2.1s and from 42.6s to the end.
+Nibbles speaks aloud 1 time between 12.4s and 13.6s and never again; silent before 12.4s and from 13.6s to the end.
+The ogre, the troll, the boar-men and the imps never speak in this clip; they only growl, grunt, squeal and snarl.
+Vexara is out to keep her fresh manicure perfect while she wins; once a nail chips she decides to end the fight at once, with willpower.
+Nibbles is out to stay hidden and alive; once the fight is over he goes back to work, with persistence.
+The ogre is out to crush her with his club, with zeal.
+The troll is out to grab her and drag her down, with grit.
+The boar-men and imps are out to overrun the camp, with zeal.
+Pace: fast and punchy; every shot opens in motion, a beat only where a line lands.
+S1 0.0-2.0s · medium, slow crane up from waist to face · Vexara, seated on the throne; the camera rises from the crimson velvet lacing at her slim waist, over the curves of the gilded dragon-wing breastplate and the ruby choker, to her lips blowing across her raised crimson nails; heavy footsteps thud off left.
+S2 2.0-4.6s · close, cut at the collarbones, three-quarter from screen left, slightly low, slow push-in · Vexara on the throne lifts her eyes from her nails to the ogre off the left edge, lip corners lifting; her voice begins at 2.1s; her look passing left of the lens, upward; raised hands at frame bottom.
+S3 4.6-6.6s · medium, profile from screen right, slightly low, slow motion · Vexara springs up from the throne and bends far back, both hands raised high, as the stone club passes just over her and slams into the moss at 6.0s in a burst of moss and sparks; the ogre's arms near left.
+S4 6.6-9.2s · close, cut at the collarbones, three-quarter from screen left, slightly low, handheld · Vexara, still bent back, her raised hands at the top of frame; her voice begins at 6.7s; her look passing left of the lens, upward to the ogre off the left edge; only fog and trunks behind her.
+S5 9.2-10.7s · medium_wide, from behind Vexara, eye level, fast pan right · Three boar-men burst squealing out of the fog between the trunks far right, cleavers raised, as two imps swoop down from the canopy above them; Vexara soft near centre, seen from behind.
+S6 10.7-12.2s · medium, low from moss level, tracking with him · Nibbles, his tiny brush clutched in one hand, scurries across the moss from the stump and dives under the throne's crimson fringe between its gilded legs; the boar-men soft in the right background.
+S7 12.2-13.8s · close, cut at the shoulders, low from the front, slow push-in · Nibbles peeks out from under the throne's crimson fringe, the brush clutched to his chest; his voice begins at 12.4s; his look passing left of the lens toward Vexara off the left edge; only gilded throne legs around him.
+S8 13.8-15.8s · medium_close, three-quarter from screen left, eye level, slow arc · Vexara, upright mid-clearing, holds her fingertips at chin height and blows across the nails, eyes on them; her voice begins at 14.4s; the boar-men charging soft in the right background.
+S9 15.8-17.8s · medium_wide, arcing from screen left to the front, eye level · The first boar-man swings his cleaver at her from screen right; Vexara spins and her right boot heel strikes his jaw at 16.8s, flinging him backward into the ferns; her hands stay raised.
+S10 17.8-19.3s · close, cut at the collarbones, low, handheld · An imp dives at Vexara's face from the upper right and her whipping long copper hair lashes it away at 18.5s, off the right edge; her raised hands at the top of frame; only fog and trunks behind her.
+S11 19.3-20.8s · medium, from beside the plant, eye level, slow push-in · The imp tumbles into the open toothy jaws of the giant carnivorous plant at the right edge of the clearing; the jaws snap shut on it at 20.0s with a wet crunch; fog behind.
+S12 20.8-22.8s · medium_wide, from the front, eye level, handheld · The second boar-man charges in from screen right; Vexara steps aside and her hip bumps him at 21.8s, sending him face-first into a tree trunk at the left edge; her hands stay raised.
+S13 22.8-24.3s · close, cut at the collarbones, three-quarter from screen right, slightly low, slow push-in · Vexara blows across her nails again, eyes on them; the third boar-man soft in the left background, backing into the fog.
+S14 24.3-25.8s · close, low from the front, slow push-in · Under the throne, Nibbles clamps both long hands over his eyes, the tiny brush still in one fist, his ears drooping; only the crimson fringe around him.
+S15 25.8-28.0s · medium, three-quarter from screen left, eye level, handheld · The slime troll looms in from screen right and his huge slimy hand clamps around Vexara's right wrist at 26.8s, dragging her raised hand down toward him, slime stretching in strands over her gold cuff; she stands her ground; both bodies in frame.
+S16 28.0-30.2s · extreme_close insert on her right index finger inside the troll's slimy grip, slow push-in · At 28.8s a small flake of crimson lacquer chips off the tip of her right index nail and drops away, leaving a bare pale nick; at 28.8s every forest sound cuts out into silence.
+S17 30.2-33.0s · close, cut at the collarbones, front, slightly low, slow push-in · Vexara's eyes travel from her nail up to the troll off the right edge; her voice begins at 30.7s; at 32.3s her irises turn bright gold; the troll's slimy shoulder soft at the right edge.
+S18 33.0-34.5s · medium, three-quarter from screen left, slightly low · Vexara raises her free left hand and snaps her fingers at 33.5s, and a burst of golden light blasts out from her fingertips with a crackling roar; the troll soft at the right edge.
+S19 34.5-37.0s · full, from the near edge, eye level, speed ramp on the impact · The golden blast throws the troll through the ferns at screen right and the ogre at screen left into tree trunks at 35.3s; the boar-men scatter squealing into the fog; Vexara middle centre, her hand raised.
+S20 37.0-38.5s · close on the plant's jaws, from beside the plant, eye level · The carnivorous plant's jaws pop open and the imp shoots out like a cork at 37.4s, tumbling through the air off the left edge; fog and trunks behind.
+S21 38.5-41.0s · medium_wide, from the clearing's left side, eye level, slow pull-out · Smoke settles; the ogre, the troll, three boar-men and two imps queue to the stump, the ogre first, one huge finger on it; Nibbles, standing on the stump, paints that claw pink; Vexara soft on the throne, right background.
+S22 41.0-43.0s · medium_close, three-quarter from screen left, slightly low, slow push-in · Vexara, seated on the throne, legs crossed, holds her fingertips at chin height and blows across the nails; her voice begins at 41.9s; her look passing left of the lens toward the queue off the left edge.
+S23 43.0-44.0s · close, from the front, eye level · The ogre lowers his eyes to his freshly painted pink claw on the stump; the queue soft behind him.
+S24 44.0-45.0s · close, cut at the collarbones, three-quarter from screen left, slow push-in · The corners of Vexara's crimson lips lift, her eyes resting on the queue off the left edge; only the gilded throne back behind her.
+All speech is in English. Only the words inside double quotation marks are ever spoken aloud; every voice direction and every other word of this text stays silent.
+S2 (2.1-4.5s) Vexara to the ogre, a woman's voice of about 27, a low velvety alto, crisp upper-class British accent, purring and amused: "Ooh. Bring that big thing over here."
+S4 (6.7-9.1s) Vexara to the ogre, bored and polite: "Mind the nails, darling — they're wet!"
+S7 (12.4-13.6s) Nibbles to Vexara, a squeaky reedy high voice, broad Cockney British accent, shrill and frantic: "Ma'am, they're everywhere!"
+S8 (14.4-15.6s) Vexara to Nibbles, airy and unbothered: "Then they'll wait."
+S17 (30.7-32.0s) Vexara to the troll, quiet and icy: "You chipped it."
+S22 (41.9-42.6s) Vexara to the ogre, sweet and final: "Next."
+No speech in S1, S3, S5, S6, S9, S10, S11, S12, S13, S14, S15, S16, S18, S19, S20, S21, S23, S24.
+Restrictions:
+- No music of any kind: no score, no soundtrack, no background music, no melody, no drone, no pad, no sting, no swell.
+- No added sound effects: no whoosh, no boom, no impact hit, no riser.
+- Only diegetic sound: the characters' voices and the natural sounds of this place.
+- No words but the quoted lines, each only inside its own Audio window; outside them no one on screen speaks, whispers, exclaims or mouths a word.
+- Image reference 7 is used for three identical boar-men and image reference 8 for two identical imps; every other referenced character appears once, as themselves.
+```
+
+</details>
+
+**ここがいい:** Twenty-four timed shots, eight reference images and six spoken lines in one 45-second run, with a chipped nail as the turning point.
+
+**作者:** [@ivanka_humeniuk](https://x.com/ivanka_humeniuk) | **元投稿:** [元投稿](https://x.com/ivanka_humeniuk/status/2130837828552794199)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/happywan-prompts?id=hw-059&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-059)**
+
+---
+
+### No. 61: Hammer against ice: a 30-second duel on a frozen lake
+
+![cinematic short](https://img.shields.io/badge/-cinematic%20short-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-060.mp4"><img src="../../assets/posters/hw-060.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-060.mp4) · [Genspark で見る](https://www.genspark.ai/tools/happywan-prompts?id=hw-060&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-060)
+
+#### プロンプト
+<details><summary>[STYLE + CAMERA + ATMOSPHERE]
+
+Relentless multi-shot fight sequence, 30 seconds, about 20 shots joined by hard cuts every 1 to 1.5 seconds, full-contact action from the very first frame and never a quiet moment, everything at real-time speed, no slow motion. A big-budget fantasy  ...</summary>
+
+```text
+[STYLE + CAMERA + ATMOSPHERE]
+
+Relentless multi-shot fight sequence, 30 seconds, about 20 shots joined by hard cuts every 1 to 1.5 seconds, full-contact action from the very first frame and never a quiet moment, everything at real-time speed, no slow motion. A big-budget fantasy epic shot on real locations with practical effects: ARRI Alexa 65, anamorphic lenses, violent handheld camera in the close combat, whip pans and crash zooms between blows, heavy motion blur, camera shake on every impact, fine film grain. Cold blue dawn on a frozen lake, muted natural grade; the only warm color is the red-hot orange of the hammer, its fire, sparks and glowing steam, against cyan ice and black water. Every frame is full of flying debris: ice shards, sparks, steam, snow dust, black water spray. Close-ups only on the warrior; the drowned warlord is always shown in wide or medium shots that keep his full three-meter height.
+
+[IMAGE REFERENCES]
+
+[ENVIRONMENT] is the exact location (not a first frame): Lake Baikal frozen at dawn, clear black ice with white bubbles frozen inside, a rocky shore with dark pines on the left, piled pressure ridges of turquoise ice shards on the right, a small rocky island with one twisted pine far behind on the right.
+
+[WARRIOR] is the exact face of THE WARRIOR and his exact full body, costume and hammer.
+
+[WARLORD] is the exact face and armor of THE DROWNED WARLORD.
+
+[LINEUP] gives their exact sizes side by side.
+
+[CAST - LOCKED]
+
+THE WARRIOR: a stocky 45-year-old Siberian, red wind-burned face, scar through the eyebrow, frost-white red-grey beard braided with small iron rings, brown bear-fur mantle, quilted padded armor, rusty chainmail, fur boots. He grips his colossal two-handed war hammer with both hands in every single shot and never drops it; its huge square iron head glows red-hot orange, and every blow explodes into fire, sparks and boiling steam. Only one of him.
+
+THE DROWNED WARLORD: a giant about three meters tall, the warrior's head only reaches his chest. Pale blue-grey waterlogged skin, a long beard frozen into icicles, two small cold white lights where the eyes are, ancient green-black corroded bronze armor fused with clear ice, frozen waterweed hanging from his shoulders, cold mist pouring off him. His powers: spears of ice burst up out of the lake at his command, his breath is a freezing white blast, and a long jagged blade of clear ice grows out of his right forearm. Only one of him.
+
+[SET MAP - FIXED]
+
+The shore with pines stays on the left of the location, the turquoise ice ridges and the island on the right. The warrior always attacks from the left side of the frame toward the right; the warlord from the right toward the left.
+
+[SHOT LIST]
+
+Shot 1 (0-1s) crash zoom, wide: the fight is already on. The warrior sprints across the black ice from the left, hammer raised; on the right the warlord bursts up out of the lake through an exploding fountain of ice and black water, right in his path.
+
+Shot 2 (1-2s) medium, handheld: first blow, the red-hot hammer hits the warlord's armored shoulder, a blast of fire, sparks and steam, ice armor cracking.
+
+Shot 3 (2-3s) wide, low: the warlord swats him with a backhand; the warrior skids across the ice on his boots, hammer scraping a groove of sparks, and is already charging back.
+
+Shot 4 (3-4.5s) tracking side: the warlord stamps, a line of ice spears bursts out of the lake racing at him; the warrior smashes through them one, two, three, each one exploding into glittering shards and steam.
+
+Shot 5 (4.5-5.5s) extreme close-up of the warrior: roaring, frost and spit flying, sparks bouncing off his face.
+
+Shot 6 (5.5-7s) low angle medium: the ice blade grows out of the warlord's forearm and slashes down; the warrior blocks with the haft, red-hot iron against ice, a hissing explosion of steam.
+
+Shot 7 (7-8s) medium, handheld: the warrior ducks the next slash and swings the hammer into the warlord's knee; the ice armor there shatters, the giant drops to one knee, cracking the lake.
+
+Shot 8 (8-9.5s) wide: still kneeling, the warlord punches the ice; a shockwave of ice spikes erupts around him in a ring and launches the warrior into the air.
+
+Shot 9 (9.5-10.5s) top-down: the warrior lands hard on his back on the black ice, the ice spiderwebbing under him, hammer still in both hands; he rolls aside as the ice blade stabs down where his head was.
+
+Shot 10 (10.5-12s) close tracking: he springs up and spins a full circle, the glowing hammer slamming into the warlord's ribs; fire and ice shards burst out of the impact.
+
+Shot 11 (12-13s) wide, dutch angle: the warlord grabs him by the fur mantle, lifts him and slams him down through the surface ice into knee-deep black water.
+
+Shot 12 (13-14.5s) medium: the warlord breathes a freezing white blast straight at him; frost races over his beard and fur and the water freezes around his legs; the hammer turns white-hot and he roars.
+
+Shot 13 (14.5-15.5s) close-up: a burst of steam, the ice around his legs explodes and he tears free.
+
+Shot 14 (15.5-17s) wide, low: he hurls himself forward and headbutts the warlord in the chest, then swings an uppercut with the hammer under its jaw; the giant's head snaps back, the icicle beard shattering.
+
+Shot 15 (17-18.5s) medium, handheld: the warlord counters with three furious ice-blade slashes; the warrior blocks two and the third rips across his fur mantle in a spray of frost.
+
+Shot 16 (18.5-20s) wide tracking: both run apart across the ice, the warrior toward the turquoise pressure ridge, the warlord raising a pillar of ice beneath his own feet.
+
+Shot 17 (20-22s) wide, low angle: the warrior leaps off the top of the pressure ridge high into the air, hammer raised overhead, the iron head blazing white-hot and trailing fire; at the same moment the warlord launches from his ice pillar into the air toward him, the ice blade grown huge, trailing freezing mist.
+
+Shot 18 (22-24s) wide, side-on, both mid-air against the dawn sky: the white-hot hammer and the giant ice blade meet in a colossal collision; a blinding blast of fire and ice, a spherical shockwave of steam and shards bursting outward.
+
+Shot 19 (24-26s) extreme wide from the shore: the shockwave slams down onto the lake; the whole ice sheet shatters in a giant ring around the impact point, black water and ice slabs thrown up, steam rolling across the lake, pines on the shore bending.
+
+[AUDIO]
+
+Native film sound only, no dialogue and no music: heavy bone-crunching impacts, sizzling red-hot iron, steam blasts, ice shattering like glass, the lake groaning and cracking, the warrior's grunts and roars, a deep drowned inhuman bellow, a massive thunderous boom for the final collision, then the roar of the ice sheet breaking.
+
+[CONSISTENCY]
+
+Real footage look, coherent anatomy, stable faces and costumes in every shot, the hammer always in the warrior's two hands, fixed screen direction, one warrior and one warlord only.
+```
+
+</details>
+
+**ここがいい:** A fixed set map, a locked cast and shots timed to the second keep a very fast fight readable from the first blow to the final collision.
+
+**作者:** [@techhalla](https://x.com/techhalla) | **元投稿:** [元投稿](https://x.com/techhalla/status/2138432292800352544)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/happywan-prompts?id=hw-060&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-060)**
 
 ---
 
