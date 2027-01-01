@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-62-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-63-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-happywan-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-happywan-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | Browse | Linear list | Gallery with filters |
 | Run a prompt | Copy and paste | One click, prompt prefilled |
 | Edit / remix | - | Change one line and regenerate |
-| All prompts | Top 120 | All 62+ |
+| All prompts | Top 120 | All 63+ |
 
 ## What is HappyWan?
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| Prompts in this repo | **62** |
-| Last updated | 2027-01-01 02:11 UTC |
+| Prompts in this repo | **63** |
+| Last updated | 2027-01-01 02:22 UTC |
 
 ## Featured
 
@@ -3928,6 +3928,60 @@ FINAL LOCK: Consistent character identities, realistic facial expressions, accur
 **Author:** [@john_my07](https://x.com/john_my07) | **Source:** [Source](https://x.com/john_my07/status/2138633964734550348)
 
 **[Try this prompt on Genspark →](https://www.genspark.ai/tools/happywan-prompts?id=hw-061&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-061)**
+
+---
+
+### No. 63: FIZZLO Mango: a 45-second soda commercial from one product photo
+
+![product ad](https://img.shields.io/badge/-product%20ad-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-062.mp4"><img src="assets/posters/hw-062.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-062.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/happywan-prompts?id=hw-062&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-062)
+
+#### Prompt
+<details><summary>[REFERENCE] Use the uploaded product image as the exact source for packaging shape, label, logo, and colors. Keep it identical in every shot. Extract the dominant color (mango orange), product name (FIZZLO), and variant (MANGO).
+
+[STYLE] Photorealistic, high-energy commercial. Se ...</summary>
+
+```text
+[REFERENCE] Use the uploaded product image as the exact source for packaging shape, label, logo, and colors. Keep it identical in every shot. Extract the dominant color (mango orange), product name (FIZZLO), and variant (MANGO).
+
+[STYLE] Photorealistic, high-energy commercial. Seamless infinite studio entirely in mango orange. Hard key light, crisp rim light, glossy highlights, deep clean shadows. Giant floating 3D letters in white and mango orange, showing only "FIZZLO" and "MANGO".
+
+[CAST] The same five diverse Western/Euro-American fashion models throughout, three women and two men, in Y2K streetwear: baggy denim, white oversized layers, chunky sneakers. Faces, hair, and outfits stay consistent.
+
+00:00–00:03 | Hook: Extreme macro of the product spinning toward the lens. It stops dead, label facing camera, on the first beat.
+
+00:03–00:08 | Group reveal: Wide shot of all five posing among the giant "FIZZLO" letters. Crash zoom to the central woman's face as she smirks and raises the product.
+
+00:08–00:13 | Variant ring: Whip pan right to a low-angle tracking shot. A male model strides through a rotating 3D ring reading "MANGO" and performs a crisp crack of the tab and a long, refreshing sip.
+
+00:13–00:18 | Sofa to overhead: Whip pan to four models cheering on a curved white sofa. Cut on the motion to an overhead shot rotating clockwise above the fifth model, standing on a giant floor graphic with the product.
+
+00:18–00:22 | Sensory break: The music drops out. Slow-motion macro of golden mango juice, rising bubbles, and ice-cold droplets moving through hard light.
+
+00:22–00:28 | Text tunnel: The beat slams back. Fast push-in through a cylinder of rotating letters to an extreme facial close-up, then four quick cuts of different models using the product, one clear action each.
+
+00:28–00:35 | Toss and catch: Fast orbit around two models tossing the product. Mid-air, time slows almost to a freeze as the camera circles it, label readable. A hand catches it and full speed snaps back.
+
+00:35–00:40 | Group payoff: Rapid pull-out to a full-body wide shot. All five land one synchronized pose, products raised, and hold.
+
+00:40–00:45 | Hero: Clean cut to the product alone, centered and still under a crisp spotlight on mango orange. "Pop the Sunshine." appears beside it.
+
+[SOUND] Punchy, bass-driven Y2K dance-pop. Whooshes on whip pans, impacts on crash zooms, tactile product sounds in close-up, near silence during the catch, and one final hit on the hero shot.
+
+[AVOID] Warped labels, misspelled text, extra fingers, changing faces or outfits, duplicate products, cluttered backgrounds.
+```
+
+</details>
+
+**Why it works:** One product photo fixes the can, and timed beats with named camera moves keep the label readable from the first spin to the hero shot.
+
+**Author:** [@Diplomeme](https://x.com/Diplomeme) | **Source:** [Source](https://x.com/Diplomeme/status/2138502398058582255)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/happywan-prompts?id=hw-062&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-062)**
 
 ---
 
