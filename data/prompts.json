@@ -947,5 +947,20 @@
   "source_video_url": "https://video.twimg.com/amplify_video/2138633900784263169/vid/avc1/1280x720/MhEdz7_T_PuUdUE9.mp4?tag=29",
   "local_poster": "assets/posters/hw-061.jpg",
   "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138633900784263169/img/B8v4T66AHm5HhQQd.jpg"
+ },
+ {
+  "id": "hw-062",
+  "title": "FIZZLO Mango: a 45-second soda commercial from one product photo",
+  "category": "product ad",
+  "prompt": "[REFERENCE] Use the uploaded product image as the exact source for packaging shape, label, logo, and colors. Keep it identical in every shot. Extract the dominant color (mango orange), product name (FIZZLO), and variant (MANGO).\n\n[STYLE] Photorealistic, high-energy commercial. Seamless infinite studio entirely in mango orange. Hard key light, crisp rim light, glossy highlights, deep clean shadows. Giant floating 3D letters in white and mango orange, showing only \"FIZZLO\" and \"MANGO\".\n\n[CAST] The same five diverse Western/Euro-American fashion models throughout, three women and two men, in Y2K streetwear: baggy denim, white oversized layers, chunky sneakers. Faces, hair, and outfits stay consistent.\n\n00:00–00:03 | Hook: Extreme macro of the product spinning toward the lens. It stops dead, label facing camera, on the first beat.\n\n00:03–00:08 | Group reveal: Wide shot of all five posing among the giant \"FIZZLO\" letters. Crash zoom to the central woman's face as she smirks and raises the product.\n\n00:08–00:13 | Variant ring: Whip pan right to a low-angle tracking shot. A male model strides through a rotating 3D ring reading \"MANGO\" and performs a crisp crack of the tab and a long, refreshing sip.\n\n00:13–00:18 | Sofa to overhead: Whip pan to four models cheering on a curved white sofa. Cut on the motion to an overhead shot rotating clockwise above the fifth model, standing on a giant floor graphic with the product.\n\n00:18–00:22 | Sensory break: The music drops out. Slow-motion macro of golden mango juice, rising bubbles, and ice-cold droplets moving through hard light.\n\n00:22–00:28 | Text tunnel: The beat slams back. Fast push-in through a cylinder of rotating letters to an extreme facial close-up, then four quick cuts of different models using the product, one clear action each.\n\n00:28–00:35 | Toss and catch: Fast orbit around two models tossing the product. Mid-air, time slows almost to a freeze as the camera circles it, label readable. A hand catches it and full speed snaps back.\n\n00:35–00:40 | Group payoff: Rapid pull-out to a full-body wide shot. All five land one synchronized pose, products raised, and hold.\n\n00:40–00:45 | Hero: Clean cut to the product alone, centered and still under a crisp spotlight on mango orange. \"Pop the Sunshine.\" appears beside it.\n\n[SOUND] Punchy, bass-driven Y2K dance-pop. Whooshes on whip pans, impacts on crash zooms, tactile product sounds in close-up, near silence during the catch, and one final hit on the hero shot.\n\n[AVOID] Warped labels, misspelled text, extra fingers, changing faces or outfits, duplicate products, cluttered backgrounds.",
+  "author": "@Diplomeme",
+  "source_url": "https://x.com/Diplomeme/status/2138502398058582255",
+  "why": "One product photo fixes the can, and timed beats with named camera moves keep the label readable from the first spin to the hero shot.",
+  "featured": false,
+  "generated_by_genspark": false,
+  "video_url": "https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-062.mp4",
+  "source_video_url": "https://video.twimg.com/amplify_video/2138501470140219392/vid/avc1/1280x720/gFZS_166q7WxAlzL.mp4?tag=29",
+  "local_poster": "assets/posters/hw-062.jpg",
+  "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138501470140219392/img/DX2il_9VMIdzrgqe.jpg"
  }
 ]
