@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-61-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-62-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-happywan-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-happywan-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | 閲覧 | リスト | 絞り込みできるギャラリー |
 | プロンプトを実行 | コピー＆ペースト | ワンクリック、入力済み |
 | 編集・アレンジ | - | 一行変えて再生成 |
-| プロンプト数 | 上位 120 件 | 全 61+ 件 |
+| プロンプト数 | 上位 120 件 | 全 62+ 件 |
 
 ## HappyWan とは？
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| このリポジトリのプロンプト数 | **61** |
-| 最終更新 | 2027-01-01 00:16 UTC |
+| このリポジトリのプロンプト数 | **62** |
+| 最終更新 | 2027-01-01 02:11 UTC |
 
 ## 注目
 
@@ -3877,6 +3877,57 @@ Real footage look, coherent anatomy, stable faces and costumes in every shot, th
 **作者:** [@techhalla](https://x.com/techhalla) | **元投稿:** [元投稿](https://x.com/techhalla/status/2138432292800352544)
 
 **[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/happywan-prompts?id=hw-060&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-060)**
+
+---
+
+### No. 62: The Last Train Home: a birthday cake, a snowy walk and a promise kept
+
+![cinematic short](https://img.shields.io/badge/-cinematic%20short-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-061.mp4"><img src="../../assets/posters/hw-061.jpg" width="640"></a>
+
+[動画をダウンロード](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-061.mp4) · [Genspark で見る](https://www.genspark.ai/tools/happywan-prompts?id=hw-061&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-061)
+
+#### プロンプト
+<details><summary>Create a 45-second ultra-photorealistic cinematic short film titled “The Last Train Home,” set on New Year’s Eve 2026.
+
+0–10s: A beautiful young adult woman wearing an elegant winter coat sits beside the window of a nearly empty train at night. Snow-covered landscapes pass outsid ...</summary>
+
+```text
+Create a 45-second ultra-photorealistic cinematic short film titled “The Last Train Home,” set on New Year’s Eve 2026.
+
+0–10s: A beautiful young adult woman wearing an elegant winter coat sits beside the window of a nearly empty train at night. Snow-covered landscapes pass outside. A small birthday cake rests beside her.
+
+10–18s: She opens an old conversation with her mother on her phone. Show two clearly readable messages sent earlier in 2026:
+“Sorry, Mom. I have to work late tonight. Happy birthday ❤️”
+“I promise I’ll bring you a cake next time.”
+She looks at the cake beside her and smiles emotionally.
+
+18–28s: The train arrives at a quiet snowy station. She walks through a peaceful residential neighborhood carrying the cake, approaching her childhood home decorated with warm festive lights.
+
+28–38s: She knocks on the door. Her elderly mother opens it, visibly surprised. The daughter gently raises the cake and whispers, “I promised, remember?” Her mother smiles tearfully and embraces her.
+
+38–45s: They sit together at the kitchen table, sharing the birthday cake. The clock strikes midnight as distant fireworks illuminate the window. End with a slow cinematic pullback, capturing their genuine laughter and happiness together.
+
+Style: Photorealistic live-action cinema, authentic human emotions, natural acting, realistic winter environments, soft film grain, warm interior lighting contrasting with cold blue exterior tones.
+
+Audio: Original emotional piano and strings, realistic train ambience, footsteps in snow, gentle dialogue and distant fireworks.
+
+Duration: 45 seconds.
+Resolution: 1080p.
+Aspect ratio: 16:9 landscape.
+
+FINAL LOCK: Consistent character identities, realistic facial expressions, accurate phone message text, natural movements, original fictional characters, no commercial logos, no copyrighted music, no subtitles or artificial CGI appearance.
+```
+
+</details>
+
+**ここがいい:** Five timed beats carry a whole story from train to kitchen table, and the same woman, coat and cake hold through every location.
+
+**作者:** [@john_my07](https://x.com/john_my07) | **元投稿:** [元投稿](https://x.com/john_my07/status/2138633964734550348)
+
+**[Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/happywan-prompts?id=hw-061&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-061)**
 
 ---
 

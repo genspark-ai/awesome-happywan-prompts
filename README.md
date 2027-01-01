@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0"></a>
-  <img src="https://img.shields.io/badge/prompts-61-orange" alt="Prompts">
+  <img src="https://img.shields.io/badge/prompts-62-orange" alt="Prompts">
   <a href="https://github.com/genspark-ai/awesome-happywan-prompts/stargazers"><img src="https://img.shields.io/github/stars/genspark-ai/awesome-happywan-prompts?style=flat" alt="GitHub stars"></a>
   <a href="https://x.com/genspark_ai"><img src="https://img.shields.io/badge/follow-%40genspark__ai-000000?logo=x&logoColor=white" alt="Follow @genspark_ai on X"></a>
 </p>
@@ -34,7 +34,7 @@
 | Browse | Linear list | Gallery with filters |
 | Run a prompt | Copy and paste | One click, prompt prefilled |
 | Edit / remix | - | Change one line and regenerate |
-| All prompts | Top 120 | All 61+ |
+| All prompts | Top 120 | All 62+ |
 
 ## What is HappyWan?
 
@@ -47,8 +47,8 @@
 
 | | |
 |---|---|
-| Prompts in this repo | **61** |
-| Last updated | 2027-01-01 00:16 UTC |
+| Prompts in this repo | **62** |
+| Last updated | 2027-01-01 02:11 UTC |
 
 ## Featured
 
@@ -3877,6 +3877,57 @@ Real footage look, coherent anatomy, stable faces and costumes in every shot, th
 **Author:** [@techhalla](https://x.com/techhalla) | **Source:** [Source](https://x.com/techhalla/status/2138432292800352544)
 
 **[Try this prompt on Genspark →](https://www.genspark.ai/tools/happywan-prompts?id=hw-060&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-060)**
+
+---
+
+### No. 62: The Last Train Home: a birthday cake, a snowy walk and a promise kept
+
+![cinematic short](https://img.shields.io/badge/-cinematic%20short-blue)
+
+#### Result
+<a href="https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-061.mp4"><img src="assets/posters/hw-061.jpg" width="640"></a>
+
+[Download the clip](https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-061.mp4) · [Watch it on Genspark](https://www.genspark.ai/tools/happywan-prompts?id=hw-061&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-061)
+
+#### Prompt
+<details><summary>Create a 45-second ultra-photorealistic cinematic short film titled “The Last Train Home,” set on New Year’s Eve 2026.
+
+0–10s: A beautiful young adult woman wearing an elegant winter coat sits beside the window of a nearly empty train at night. Snow-covered landscapes pass outsid ...</summary>
+
+```text
+Create a 45-second ultra-photorealistic cinematic short film titled “The Last Train Home,” set on New Year’s Eve 2026.
+
+0–10s: A beautiful young adult woman wearing an elegant winter coat sits beside the window of a nearly empty train at night. Snow-covered landscapes pass outside. A small birthday cake rests beside her.
+
+10–18s: She opens an old conversation with her mother on her phone. Show two clearly readable messages sent earlier in 2026:
+“Sorry, Mom. I have to work late tonight. Happy birthday ❤️”
+“I promise I’ll bring you a cake next time.”
+She looks at the cake beside her and smiles emotionally.
+
+18–28s: The train arrives at a quiet snowy station. She walks through a peaceful residential neighborhood carrying the cake, approaching her childhood home decorated with warm festive lights.
+
+28–38s: She knocks on the door. Her elderly mother opens it, visibly surprised. The daughter gently raises the cake and whispers, “I promised, remember?” Her mother smiles tearfully and embraces her.
+
+38–45s: They sit together at the kitchen table, sharing the birthday cake. The clock strikes midnight as distant fireworks illuminate the window. End with a slow cinematic pullback, capturing their genuine laughter and happiness together.
+
+Style: Photorealistic live-action cinema, authentic human emotions, natural acting, realistic winter environments, soft film grain, warm interior lighting contrasting with cold blue exterior tones.
+
+Audio: Original emotional piano and strings, realistic train ambience, footsteps in snow, gentle dialogue and distant fireworks.
+
+Duration: 45 seconds.
+Resolution: 1080p.
+Aspect ratio: 16:9 landscape.
+
+FINAL LOCK: Consistent character identities, realistic facial expressions, accurate phone message text, natural movements, original fictional characters, no commercial logos, no copyrighted music, no subtitles or artificial CGI appearance.
+```
+
+</details>
+
+**Why it works:** Five timed beats carry a whole story from train to kitchen table, and the same woman, coat and cake hold through every location.
+
+**Author:** [@john_my07](https://x.com/john_my07) | **Source:** [Source](https://x.com/john_my07/status/2138633964734550348)
+
+**[Try this prompt on Genspark →](https://www.genspark.ai/tools/happywan-prompts?id=hw-061&utm_source=github&utm_medium=awesome&utm_campaign=awesome-happywan-prompts&utm_content=hw-061)**
 
 ---
 
