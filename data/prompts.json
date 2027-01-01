@@ -932,5 +932,20 @@
   "source_video_url": "https://video.twimg.com/amplify_video/2138431743359172608/vid/avc1/720x480/kDH6pw_0REhWdLpa.mp4?tag=29",
   "local_poster": "assets/posters/hw-060.jpg",
   "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138431743359172608/img/NdBMfMmHEmde3TYe.jpg"
+ },
+ {
+  "id": "hw-061",
+  "title": "The Last Train Home: a birthday cake, a snowy walk and a promise kept",
+  "category": "cinematic short",
+  "prompt": "Create a 45-second ultra-photorealistic cinematic short film titled “The Last Train Home,” set on New Year’s Eve 2026.\n\n0–10s: A beautiful young adult woman wearing an elegant winter coat sits beside the window of a nearly empty train at night. Snow-covered landscapes pass outside. A small birthday cake rests beside her.\n\n10–18s: She opens an old conversation with her mother on her phone. Show two clearly readable messages sent earlier in 2026:\n“Sorry, Mom. I have to work late tonight. Happy birthday ❤️”\n“I promise I’ll bring you a cake next time.”\nShe looks at the cake beside her and smiles emotionally.\n\n18–28s: The train arrives at a quiet snowy station. She walks through a peaceful residential neighborhood carrying the cake, approaching her childhood home decorated with warm festive lights.\n\n28–38s: She knocks on the door. Her elderly mother opens it, visibly surprised. The daughter gently raises the cake and whispers, “I promised, remember?” Her mother smiles tearfully and embraces her.\n\n38–45s: They sit together at the kitchen table, sharing the birthday cake. The clock strikes midnight as distant fireworks illuminate the window. End with a slow cinematic pullback, capturing their genuine laughter and happiness together.\n\nStyle: Photorealistic live-action cinema, authentic human emotions, natural acting, realistic winter environments, soft film grain, warm interior lighting contrasting with cold blue exterior tones.\n\nAudio: Original emotional piano and strings, realistic train ambience, footsteps in snow, gentle dialogue and distant fireworks.\n\nDuration: 45 seconds.\nResolution: 1080p.\nAspect ratio: 16:9 landscape.\n\nFINAL LOCK: Consistent character identities, realistic facial expressions, accurate phone message text, natural movements, original fictional characters, no commercial logos, no copyrighted music, no subtitles or artificial CGI appearance.",
+  "author": "@john_my07",
+  "source_url": "https://x.com/john_my07/status/2138633964734550348",
+  "why": "Five timed beats carry a whole story from train to kitchen table, and the same woman, coat and cake hold through every location.",
+  "featured": false,
+  "generated_by_genspark": false,
+  "video_url": "https://github.com/genspark-ai/awesome-happywan-prompts/releases/download/videos/hw-061.mp4",
+  "source_video_url": "https://video.twimg.com/amplify_video/2138633900784263169/vid/avc1/1280x720/MhEdz7_T_PuUdUE9.mp4?tag=29",
+  "local_poster": "assets/posters/hw-061.jpg",
+  "source_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138633900784263169/img/B8v4T66AHm5HhQQd.jpg"
  }
 ]
